@@ -1,0 +1,4945 @@
+{
+  "releaseVersion": "2026.W50",
+  "weekId": "2026-W50",
+  "publishedAt": "2026-12-10T23:21:56+08:00",
+  "qqGroup": "1129539967",
+  "opportunities": [
+    {
+      "id": "opp-cxcy",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "S",
+      "discipline": "综合",
+      "title": "中国国际大学生创新大赛（原“互联网+”）",
+      "spotlightHook": "国内规格最高的大学生创新赛事",
+      "shortReward": "国家级奖项",
+      "fitWho": "有创业项目或成熟想法的团队",
+      "timeCost": "3~6 个月打磨项目，需团队",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-04-30",
+      "officialUrl": "https://cy.ncss.cn",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "saikr-kyb-translation26",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "2026年第五届“空英杯”全国大学生英语翻译竞赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-10-15 ~ 2026-12-11",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-11",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-05-11",
+      "registrationDeadline": "2026-12-11",
+      "competitionStart": "2026-10-15",
+      "competitionEnd": "2026-12-11",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/KYB/translation26",
+      "registrationUrl": "https://www.saikr.com/vse/KYB/translation26",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "《空中英语教室》杂志社",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1788335912621/1788335912621h5ay3287t1p.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/KYB/translation26"
+        }
+      ]
+    },
+    {
+      "id": "saikr-office26",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "其他",
+      "title": "2026年全国大学生Office办公应用能力大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "society公开赛",
+      "timeCost": "2026-12-12 ~ 2026-12-12",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-12",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-07-27",
+      "registrationDeadline": "2026-12-12",
+      "competitionStart": "2026-12-12",
+      "competitionEnd": "2026-12-12",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/Office26",
+      "registrationUrl": "https://www.saikr.com/vse/Office26",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "大国英才（北京）职业技能鉴定中心",
+      "editionTrack": "society",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1785296549228/1785296549228g2zhnx96nm7.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/Office26"
+        }
+      ]
+    },
+    {
+      "id": "saikr-hqbrgzn2603",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "【本周末开考】2026“华青杯”大学生人工智能大赛——AI机器人素养赛项",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "ai公开赛",
+      "timeCost": "2026-12-13 ~ 2026-12-14",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-13",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-07-16",
+      "registrationDeadline": "2026-12-13",
+      "competitionStart": "2026-12-13",
+      "competitionEnd": "2026-12-14",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/HQBRGZN2603",
+      "registrationUrl": "https://www.saikr.com/vse/HQBRGZN2603",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国国际科技促进会青少年人工智能教育普及工作委员会",
+      "editionTrack": "ai",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1783497448520/1783497448520show1x2bjc.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/HQBRGZN2603"
+        }
+      ]
+    },
+    {
+      "id": "saikr-robot-arborseek-26",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "【倒计时3天】2026全国大学生机器人与算法大赛-模拟仿真赛道",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "ai公开赛",
+      "timeCost": "2026-11-13 ~ 2026-12-13",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-13",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-04-20",
+      "registrationDeadline": "2026-12-13",
+      "competitionStart": "2026-11-13",
+      "competitionEnd": "2026-12-13",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/Robot/arborseek/26",
+      "registrationUrl": "https://www.saikr.com/vse/Robot/arborseek/26",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国机电一体化技术应用协会",
+      "editionTrack": "ai",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1794386053413/17943860534132r6dl1yqurj.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/Robot/arborseek/26"
+        }
+      ]
+    },
+    {
+      "id": "opp-tc-pwcj2c",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "2026 Qoder 高校创造力大赛",
+      "spotlightHook": "天池算法赛，线上提交拿奖金",
+      "shortReward": "9 万奖金",
+      "fitWho": "会建模 / 算法 / 数据分析",
+      "timeCost": "线上赛，按榜提交",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "deadline": "2026-12-15",
+      "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532536/introduction",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "saikr-pyds-3",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "其他",
+      "title": "【年度口碑赛事】第三届“声声不息”大学生配音大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "值得关注的机会",
+      "timeCost": "2026-10-18 ~ 2026-12-17",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-17",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-10-19",
+      "registrationDeadline": "2026-12-17",
+      "competitionStart": "2026-10-18",
+      "competitionEnd": "2026-12-17",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/pyds/3",
+      "registrationUrl": "https://www.saikr.com/vse/pyds/3",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中华出版促进会",
+      "editionTrack": "art_assessment",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1791856072799/17918560727993uuicdjk1ou.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/pyds/3"
+        }
+      ]
+    },
+    {
+      "id": "saikr-2026industrial",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "【26年最后一场】第二届工业互联网技术与应用挑战赛——工业互联网专项赛道",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "ai公开赛",
+      "timeCost": "2026-12-19 ~ 2026-12-20",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-18",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-02-25",
+      "registrationDeadline": "2026-12-18",
+      "competitionStart": "2026-12-19",
+      "competitionEnd": "2026-12-20",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/2026Industrial",
+      "registrationUrl": "https://www.saikr.com/vse/2026Industrial",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国互联网协会智慧教育工作委员会",
+      "editionTrack": "ai",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1783592606120/1783592606120302bgxff5u6.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/2026Industrial"
+        }
+      ]
+    },
+    {
+      "id": "saikr-mental202602",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "科学健康",
+      "title": "【最后一场】2026年高校大学生健康与心理能力大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "society公开赛",
+      "timeCost": "2026-07-15 ~ 2026-12-19",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-19",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-07-16",
+      "registrationDeadline": "2026-12-19",
+      "competitionStart": "2026-07-15",
+      "competitionEnd": "2026-12-19",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/Mental202602",
+      "registrationUrl": "https://www.saikr.com/vse/Mental202602",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国商业技师协会",
+      "editionTrack": "society",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1783670762054/1783670762054igisy3ty48.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/Mental202602"
+        }
+      ]
+    },
+    {
+      "id": "saikr-reading2026",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "2026年第六届《英语世界》杯全国大学生英语阅读大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-12-20 ~ 2026-12-20",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-19",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-10-20",
+      "registrationDeadline": "2026-12-19",
+      "competitionStart": "2026-12-20",
+      "competitionEnd": "2026-12-20",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/Reading2026",
+      "registrationUrl": "https://www.saikr.com/vse/Reading2026",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "商务印书馆《英语世界》杂志社",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1792551620318/17925516203184vbekuiczqe.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/Reading2026"
+        }
+      ]
+    },
+    {
+      "id": "saikr-zwb2026",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "【最后一场】2026年“中外杯”大学生英语翻译大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-12-19 ~ 2026-12-19",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-19",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-28",
+      "registrationDeadline": "2026-12-19",
+      "competitionStart": "2026-12-19",
+      "competitionEnd": "2026-12-19",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/ZWB2026",
+      "registrationUrl": "https://www.saikr.com/vse/ZWB2026",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国外文局亚太传播中心（人民中国杂志社、中国报道杂志社）",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1787888976932/1787888976932wjyxdkau8yj.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/ZWB2026"
+        }
+      ]
+    },
+    {
+      "id": "saikr-soim26a",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "科学健康",
+      "title": "【即将截止】第五届全国大学生奥林匹克数学竞赛（秋季赛）",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "match公开赛",
+      "timeCost": "2026-12-19 ~ 2026-12-19",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-19",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-25",
+      "registrationDeadline": "2026-12-19",
+      "competitionStart": "2026-12-19",
+      "competitionEnd": "2026-12-19",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/SOIM26A",
+      "registrationUrl": "https://www.saikr.com/vse/SOIM26A",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "数学周报社",
+      "editionTrack": "match",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1787650783117/1787650783117gr10sm1ad1g.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/SOIM26A"
+        }
+      ]
+    },
+    {
+      "id": "opp-tc-pwcie2",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "余震预测技术国际大赛",
+      "spotlightHook": "天池算法赛，线上提交拿奖金",
+      "shortReward": "3 万奖金",
+      "fitWho": "会建模 / 算法 / 数据分析",
+      "timeCost": "线上赛，按榜提交",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "deadline": "2026-12-20",
+      "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532460/introduction",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "saikr-kybreading26",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "2026年第五届“空英杯”全国大学生英语阅读竞赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-12-20 ~ 2026-12-20",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-20",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-09-10",
+      "registrationDeadline": "2026-12-20",
+      "competitionStart": "2026-12-20",
+      "competitionEnd": "2026-12-20",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/KYBreading26",
+      "registrationUrl": "https://www.saikr.com/vse/KYBreading26",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "《空中英语教室》杂志社",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1788860394739/17888603947393k0ian1pscw.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/KYBreading26"
+        }
+      ]
+    },
+    {
+      "id": "saikr-cxjyzqj2026",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "创新实践",
+      "title": "“远见者杯”全国大学生创新促进就业大赛职业技能素养",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "值得关注的机会",
+      "timeCost": "2026-07-12 ~ 2026-12-19",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-20",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-07-13",
+      "registrationDeadline": "2026-12-20",
+      "competitionStart": "2026-07-12",
+      "competitionEnd": "2026-12-19",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/CXJYZqj2026",
+      "registrationUrl": "https://www.saikr.com/vse/CXJYZqj2026",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "远见者杯全国大学生创新促进就业大赛组委会 / 四川汇鑫创融大数据研究院",
+      "editionTrack": "occupation",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1783330855866/1783330855866z3jynqjcqs.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/CXJYZqj2026"
+        }
+      ]
+    },
+    {
+      "id": "saikr-xmtdx2026",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "其他",
+      "title": "2026年第五届大学生新媒体大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "值得关注的机会",
+      "timeCost": "2026-07-31 ~ 2026-12-19",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-20",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-07-27",
+      "registrationDeadline": "2026-12-20",
+      "competitionStart": "2026-07-31",
+      "competitionEnd": "2026-12-19",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/XMTDX2026",
+      "registrationUrl": "https://www.saikr.com/vse/XMTDX2026",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "大国英才（北京）职业技能鉴定中心",
+      "editionTrack": "art_assessment",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1784712373562/1784712373562yjpxei2k9c.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/XMTDX2026"
+        }
+      ]
+    },
+    {
+      "id": "saikr-2026rgzn",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "2026年高校大学生“工创杯”人工智能知识大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "ai公开赛",
+      "timeCost": "2026-12-20 ~ 2026-12-20",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-20",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-10",
+      "registrationDeadline": "2026-12-20",
+      "competitionStart": "2026-12-20",
+      "competitionEnd": "2026-12-20",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/2026RGZN",
+      "registrationUrl": "https://www.saikr.com/vse/2026RGZN",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国商业技师协会",
+      "editionTrack": "ai",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1786327256999/1786327256999nxrfw7qu8y.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/2026RGZN"
+        }
+      ]
+    },
+    {
+      "id": "saikr-writing2026",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "2026年第六届《英语世界》杯全国大学生英语写作大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-10-25 ~ 2026-12-25",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-25",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-10-27",
+      "registrationDeadline": "2026-12-25",
+      "competitionStart": "2026-10-25",
+      "competitionEnd": "2026-12-25",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/Writing2026",
+      "registrationUrl": "https://www.saikr.com/vse/Writing2026",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "商务印书馆《英语世界》杂志社",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1792737854686/1792737854686kkkfcdwbbsi.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/Writing2026"
+        }
+      ]
+    },
+    {
+      "id": "saikr-aigc-xmtcz",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "【免费参赛】2026年全国大学生AIGC·新媒体创作大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "society公开赛",
+      "timeCost": "2026-07-28 ~ 2026-12-25",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-25",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-07-28",
+      "registrationDeadline": "2026-12-25",
+      "competitionStart": "2026-07-28",
+      "competitionEnd": "2026-12-25",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/aigc/xmtcz",
+      "registrationUrl": "https://www.saikr.com/vse/aigc/xmtcz",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "北京都奔信息科技有限公司 / AIGC·新媒体创作大赛组委会",
+      "editionTrack": "society",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1784704056499/178470405649954wrl5wtpos.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/aigc/xmtcz"
+        }
+      ]
+    },
+    {
+      "id": "saikr-clcomputer-2026wt",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "【收官场】2026年第二届计算机能力竞赛暨城市联赛（冬季赛）——计算机素养赛道",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "ai公开赛",
+      "timeCost": "2026-12-26 ~ 2026-12-27",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-25",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-28",
+      "registrationDeadline": "2026-12-25",
+      "competitionStart": "2026-12-26",
+      "competitionEnd": "2026-12-27",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/CLComputer2026WT",
+      "registrationUrl": "https://www.saikr.com/vse/CLComputer2026WT",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "大连市计算机学会、苏州市计算机学会、天津市计算机学会",
+      "editionTrack": "ai",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1787127539463/1787127539463bba177tbhr9.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/CLComputer2026WT"
+        }
+      ]
+    },
+    {
+      "id": "saikr-2026-hbzs",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "科学健康",
+      "title": "【最后一场】第四届“生态先锋，绿色挑战”大学生环保知识大赛 ● 秋季赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "值得关注的机会",
+      "timeCost": "2026-12-26 ~ 2026-12-26",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-26",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-13",
+      "registrationDeadline": "2026-12-26",
+      "competitionStart": "2026-12-26",
+      "competitionEnd": "2026-12-26",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/2026/HBZS",
+      "registrationUrl": "https://www.saikr.com/vse/2026/HBZS",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中华环保联合会 / 中华环保联合会青少年环境友好行动工作委员会",
+      "editionTrack": "environment",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1786009198523/1786009198523k27vh7sdf5o.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/2026/HBZS"
+        }
+      ]
+    },
+    {
+      "id": "saikr-2026sjfx",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "2026年高校大学生“工创杯”数据分析大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "match公开赛",
+      "timeCost": "2026-12-26 ~ 2026-12-26",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-26",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-09-14",
+      "registrationDeadline": "2026-12-26",
+      "competitionStart": "2026-12-26",
+      "competitionEnd": "2026-12-26",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/2026SJFX",
+      "registrationUrl": "https://www.saikr.com/vse/2026SJFX",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国商业技师协会",
+      "editionTrack": "match",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1788506856873/17885068568730s76pb8tobgd.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/2026SJFX"
+        }
+      ]
+    },
+    {
+      "id": "saikr-2026-syyf",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "【最后17天】第三届“中国故事大赛·双语中国”大学生英语语法大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-12-26 ~ 2026-12-26",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-26",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-11",
+      "registrationDeadline": "2026-12-26",
+      "competitionStart": "2026-12-26",
+      "competitionEnd": "2026-12-26",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/2026/SYYF",
+      "registrationUrl": "https://www.saikr.com/vse/2026/SYYF",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国寓言文学研究会教育教学专业委员会",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1794207948705/1794207948705n2vq7gn6f2k.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/2026/SYYF"
+        }
+      ]
+    },
+    {
+      "id": "saikr-swch2026",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "其他",
+      "title": "最后一场 | 2026年高校大学生商务外语词汇大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-12-26 ~ 2026-12-26",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-26",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-07-21",
+      "registrationDeadline": "2026-12-26",
+      "competitionStart": "2026-12-26",
+      "competitionEnd": "2026-12-26",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/SWCH2026",
+      "registrationUrl": "https://www.saikr.com/vse/SWCH2026",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国对外贸易经济合作企业协会国际商务与语言服务工作委员会",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1784254840143/1784254840143cg11xv68ypd.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/SWCH2026"
+        }
+      ]
+    },
+    {
+      "id": "saikr-bett-read-5",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "第五届“BETT杯”大学生英语阅读大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-12-26 ~ 2026-12-26",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-26",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-11-02",
+      "registrationDeadline": "2026-12-26",
+      "competitionStart": "2026-12-26",
+      "competitionEnd": "2026-12-26",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/bett/read/5",
+      "registrationUrl": "https://www.saikr.com/vse/bett/read/5",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国城市商业网点建设管理联合会",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1793869384303/1793869384303i09thj8nsfp.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/bett/read/5"
+        }
+      ]
+    },
+    {
+      "id": "saikr-59954",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "2026全国大学生机器人与算法大赛-知识竞答赛道",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "ai公开赛",
+      "timeCost": "2026-12-26 ~ 2026-12-26",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-26",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-09-10",
+      "registrationDeadline": "2026-12-26",
+      "competitionStart": "2026-12-26",
+      "competitionEnd": "2026-12-26",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/59954",
+      "registrationUrl": "https://www.saikr.com/vse/59954",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国机电一体化技术应用协会",
+      "editionTrack": "ai",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1794299846643/1794299846643jepo7vw5s4l.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/59954"
+        }
+      ]
+    },
+    {
+      "id": "saikr-slgj-zss-2026",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "【最后一场】第三届“丝路杯”大学生知识文化大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "值得关注的机会",
+      "timeCost": "2026-12-27 ~ 2026-12-27",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-27",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-07-13",
+      "registrationDeadline": "2026-12-27",
+      "competitionStart": "2026-12-27",
+      "competitionEnd": "2026-12-27",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/SLGJ/ZSS/2026",
+      "registrationUrl": "https://www.saikr.com/vse/SLGJ/ZSS/2026",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国国际商会商业行业商会",
+      "editionTrack": "art_assessment",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1792719827302/1792719827302azlrwb2b9r.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/SLGJ/ZSS/2026"
+        }
+      ]
+    },
+    {
+      "id": "saikr-2026r",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "第四届“中外传播杯”大学生英语阅读大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-12-27 ~ 2026-12-27",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-27",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-19",
+      "registrationDeadline": "2026-12-27",
+      "competitionStart": "2026-12-27",
+      "competitionEnd": "2026-12-27",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/2026R",
+      "registrationUrl": "https://www.saikr.com/vse/2026R",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国外文局亚太传播中心 (人民中国杂志社、中国报道杂志社)",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1786695471283/1786695471283av39735py4g.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/2026R"
+        }
+      ]
+    },
+    {
+      "id": "opp-tc-pwcj0g",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
+      "spotlightHook": "天池算法赛，线上提交拿奖金",
+      "shortReward": "2 万奖金",
+      "fitWho": "会建模 / 算法 / 数据分析",
+      "timeCost": "线上赛，按榜提交",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "deadline": "2026-12-31",
+      "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532510/introduction",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "opp-3chuang",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "商科",
+      "title": "全国大学生电子商务“三创赛”",
+      "spotlightHook": "电商创业实战，团队参赛",
+      "shortReward": "国家级奖项",
+      "fitWho": "有电商或创业项目想法",
+      "timeCost": "2~4 个月，需 3~5 人组队",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-20",
+      "officialUrl": "https://www.3chuang.net",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "saikr-bxbxz2026",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "2026第二届“冰雪杯”全国大学生外语写作大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-11-28 ~ 2026-12-27",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2027-01-31",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-09-10",
+      "registrationDeadline": "2027-01-31",
+      "competitionStart": "2026-11-28",
+      "competitionEnd": "2026-12-27",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/BXBXZ2026",
+      "registrationUrl": "https://www.saikr.com/vse/BXBXZ2026",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "哈尔滨市人民对外友好服务中心",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1788317869007/1788317869007p9if3g6bvbq.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/BXBXZ2026"
+        }
+      ]
+    },
+    {
+      "id": "opp-imagine-cup",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "微软 Imagine Cup 全球学生科技竞赛",
+      "spotlightHook": "微软官方全球学生 AI 大赛",
+      "shortReward": "$100,000",
+      "fitWho": "有 AI 产品 demo、能组队",
+      "timeCost": "3~4 周备赛，需 3~5 人",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-31",
+      "officialUrl": "https://imaginecup.microsoft.com",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-red-dot",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "设计",
+      "title": "红点设计奖 · 设计概念",
+      "spotlightHook": "面向学生的红点概念设计奖",
+      "shortReward": "红点奖",
+      "fitWho": "设计或产品专业、有原创概念",
+      "timeCost": "1~2 个月打磨概念与作品集",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-02-01",
+      "officialUrl": "https://www.red-dot.org",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-swift",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "WWDC Swift Student Challenge",
+      "spotlightHook": "提交原创 App 赢 WWDC 资格",
+      "shortReward": "参会 + 会员",
+      "fitWho": "会 Swift、能独立做 App",
+      "timeCost": "2~3 周做一个 Playground App",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "高中生",
+        "本科生"
+      ],
+      "deadline": "2027-02-15",
+      "officialUrl": "https://developer.apple.com/swift-student-challenge/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-tiaozhanbei",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "title": "“挑战杯”全国大学生课外学术科技作品竞赛",
+      "spotlightHook": "经典学术科技竞赛，保研加分",
+      "shortReward": "国家级奖项",
+      "fitWho": "有学术或科技原创作品",
+      "timeCost": "半年备赛，校赛到国赛",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-03-05",
+      "officialUrl": "https://www.tiaozhanbei.net",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-tc-pwcj2e",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
+      "spotlightHook": "天池算法赛，线上提交拿奖金",
+      "shortReward": "10 万奖金",
+      "fitWho": "会建模 / 算法 / 数据分析",
+      "timeCost": "线上赛，按榜提交",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "deadline": "2027-03-11",
+      "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532538/introduction",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "opp-tc-pwcj2d",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
+      "spotlightHook": "天池算法赛，线上提交拿奖金",
+      "shortReward": "10 万奖金",
+      "fitWho": "会建模 / 算法 / 数据分析",
+      "timeCost": "线上赛，按榜提交",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "deadline": "2027-03-11",
+      "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532537/introduction",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "opp-lanqiao",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "蓝桥杯全国软件和信息技术专业人才大赛",
+      "spotlightHook": "IT 求职认可度高的编程赛",
+      "shortReward": "国家级奖项",
+      "fitWho": "会算法与编程，想刷简历",
+      "timeCost": "按赛程，省赛到国赛",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-03-31",
+      "officialUrl": "https://dasai.lanqiao.cn",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-tc-pwchl0",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "【打榜赛】CCL25-Eval 任务2：第三届汉语框架语义解析评测",
+      "spotlightHook": "天池算法赛，线上提交拿奖金",
+      "shortReward": "5000 元奖金",
+      "fitWho": "会建模 / 算法 / 数据分析",
+      "timeCost": "线上赛，按榜提交",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "deadline": "2027-05-25",
+      "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532338/introduction",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "opp-tc-pwcj0l",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "OpenLET 具身智能挑战赛",
+      "spotlightHook": "天池算法赛，线上提交拿奖金",
+      "shortReward": "50 万奖金",
+      "fitWho": "会建模 / 算法 / 数据分析",
+      "timeCost": "线上赛，按榜提交",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "deadline": "2027-05-31",
+      "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532515/introduction",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "opp-dgm",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "设计",
+      "title": "全国大学生广告艺术大赛（大广赛）",
+      "spotlightHook": "广告设计方向规模最大的赛事",
+      "shortReward": "国家级奖项",
+      "fitWho": "广告、视觉、策划方向",
+      "timeCost": "1~2 个月出创意作品",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-06-30",
+      "officialUrl": "https://www.sun-ada.net",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-nuedc",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "全国大学生电子设计竞赛",
+      "spotlightHook": "电子设计与嵌入式国赛",
+      "shortReward": "国家级奖项",
+      "fitWho": "电子、自动化、嵌入式方向",
+      "timeCost": "赛前集训，集中 4 天竞赛",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生"
+      ],
+      "deadline": "2027-08-31",
+      "officialUrl": "https://www.nuedc-training.com.cn",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-mcm",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "title": "全国大学生数学建模竞赛",
+      "spotlightHook": "三天三夜，数学建模国赛",
+      "shortReward": "国家级奖项",
+      "fitWho": "会建模、编程与论文写作",
+      "timeCost": "集中 3 天，赛前需训练",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生"
+      ],
+      "deadline": "2027-09-10",
+      "officialUrl": "https://www.mcm.edu.cn",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-dp-sxxxy",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "AWS MSP AI Hackathon",
+      "spotlightHook": "全球线上黑客松，远程可参加",
+      "shortReward": "奖金 $64,000",
+      "fitWho": "会开发 / 设计 / 产品，能英文协作",
+      "timeCost": "线上 1~3 天集中开发",
+      "regions": [
+        "海外"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "deadline": "2026-12-11",
+      "officialUrl": "https://aws-agentic-msp.devpost.com/",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "opp-fwwb",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "中国大学生服务外包创新创业大赛",
+      "spotlightHook": "服务外包方向的创新创业赛",
+      "shortReward": "国家级奖项",
+      "fitWho": "有软件或服务类项目",
+      "timeCost": "3~4 个月，团队协作",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-03-31",
+      "officialUrl": "https://www.fwwb.org.cn",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-jsjds",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "中国大学生计算机设计大赛",
+      "spotlightHook": "面向计算机专业的作品赛",
+      "shortReward": "国家级奖项",
+      "fitWho": "会开发、能做完整作品",
+      "timeCost": "2~3 个月做参赛作品",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生"
+      ],
+      "deadline": "2027-04-30",
+      "officialUrl": "https://jsjds.blcu.edu.cn",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-guocai",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "外研社·国才杯 全国大学生外语能力大赛",
+      "spotlightHook": "国家级外语能力权威赛事",
+      "shortReward": "国家级奖项",
+      "fitWho": "英语基础好、想拿国奖背书",
+      "timeCost": "按赛项报名，线上初赛",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-05-31",
+      "officialUrl": "https://ucc.fltrp.com",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "opp-mt-1w9uyz",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "软件交付决策规划实习生",
+      "spotlightHook": "技术类实习，北京/深圳",
+      "fitWho": "计算机 / 软件 / 算法方向",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京",
+        "深圳"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-09",
+      "deadlineKind": "reference",
+      "deadlineText": "参考截止 2027-01-09",
+      "status": "open",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4982120715&highlightType=campus",
+      "collectedAt": "2026-12-10T15:10:20.648Z",
+      "verifiedAt": "2026-12-10",
+      "company": "美团",
+      "jobId": "4982120715",
+      "platformId": null,
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "1）有良好的逻辑思维，能独立解决问题的能力，具备沟通和抽象能力； 2）具备基础编程能力，熟悉主流语言中的一种 C++、Python；",
+      "kind": "position",
+      "domain": "计算机与 AI",
+      "origin": "existing",
+      "previousId": "opp-mt-1w9uyz",
+      "sources": [
+        "feed",
+        "meituan"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-nmemax",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "静态感知实习生",
+      "spotlightHook": "技术类实习，北京",
+      "fitWho": "计算机 / 软件 / 算法方向",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-09",
+      "deadlineKind": "reference",
+      "deadlineText": "参考截止 2027-01-09",
+      "status": "open",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4980956224&highlightType=campus",
+      "collectedAt": "2026-12-10T15:10:20.648Z",
+      "verifiedAt": "2026-12-10",
+      "company": "美团",
+      "jobId": "4980956224",
+      "platformId": null,
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "1. 需要每周至少实习3天，至少实习3个月，能吃苦，自驱力强。 2. 具有良好的深度学习基础，熟悉CNN、Transformer等模型，具有实际应用的模型调优经验。 3. 熟练掌握Python/C++，有良好的编程习惯。",
+      "kind": "position",
+      "domain": "其他",
+      "origin": "existing",
+      "previousId": "opp-mt-nmemax",
+      "sources": [
+        "feed",
+        "meituan"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-jw2s4c",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "商科",
+      "title": "AI 产品经理实习生（营销补贴提效方向）",
+      "spotlightHook": "产品类实习，北京",
+      "fitWho": "产品 / 运营 / 增长方向",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-09",
+      "deadlineKind": "reference",
+      "deadlineText": "参考截止 2027-01-09",
+      "status": "open",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4991961421&highlightType=campus",
+      "collectedAt": "2026-12-10T15:10:20.648Z",
+      "verifiedAt": "2026-12-10",
+      "company": "美团",
+      "jobId": "4991961421",
+      "platformId": null,
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "1. 本科及以上在读，专业不限，计算机、人工智能、统计学、数据科学、经济学等相关专业优先。 2. 对 AI 产品有好奇心和动手意愿，深度使用过至少一款大模型产品，有自己的使用心得，能结合具体任务说明如何判断和改进输出质量；有提示词设计、工具调用或 Agent 应用实践者优先。 3. 具备较强的数据分析能力，能借助数据分析工具拆解业务问题；对投入产出和增量效果有基本认识，愿意验证数据背后的原因。 4. 能从用户视角理解需求，把模糊问题转化为清晰的产品方案和验收标准；沟通主动，能与运营、算法和研发同学协作推进并跟进结果。 5. 有 AI 产品、营销产品、策略产品或数据分析相关实习或项目经验者优先。",
+      "kind": "position",
+      "domain": "商业管理",
+      "origin": "existing",
+      "previousId": "opp-mt-jw2s4c",
+      "sources": [
+        "feed",
+        "meituan"
+      ],
+      "alternateUrl": null,
+      "suspectedDuplicate": true
+    },
+    {
+      "id": "opp-mt-1irkse",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "商科",
+      "title": "体验产品实习生",
+      "spotlightHook": "产品类实习，北京",
+      "fitWho": "产品 / 运营 / 增长方向",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-09",
+      "deadlineKind": "reference",
+      "deadlineText": "参考截止 2027-01-09",
+      "status": "open",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4961302553&highlightType=campus",
+      "collectedAt": "2026-12-10T15:10:20.648Z",
+      "verifiedAt": "2026-12-10",
+      "company": "美团",
+      "jobId": "4961302553",
+      "platformId": null,
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "1. 硕士研究生学历，具备产品设计或相关领域专业背景。 2. 对骑行场景有深刻理解，热爱骑行文化者优先。 3. 具备良好的逻辑思维与沟通能力，能够跨团队协作推进项目。 4. 熟悉用户研究方法与数据分析工具，具备产品规划能力。",
+      "kind": "position",
+      "domain": "创新实践",
+      "origin": "existing",
+      "previousId": "opp-mt-1irkse",
+      "sources": [
+        "feed",
+        "meituan"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-yg4f5u",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "设计",
+      "title": "UI与视觉设计实习生 UI & Visual Design Intern",
+      "spotlightHook": "设计类实习，深圳",
+      "fitWho": "UI / 视觉 / 交互设计方向",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "深圳"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-09",
+      "deadlineKind": "reference",
+      "deadlineText": "参考截止 2027-01-09",
+      "status": "open",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4939759893&highlightType=campus",
+      "collectedAt": "2026-12-10T15:10:20.648Z",
+      "verifiedAt": "2026-12-10",
+      "company": "美团",
+      "jobId": "4939759893",
+      "platformId": null,
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "1）具备 Web UI/UX 设计经验： 有实际网页端产品设计项目，理解基础交互逻辑、用户流程、组件状态及响应式设计。 2）优秀的 UI 审美与视觉基本功： 具备国际化设计视野，擅长信息排版、交互效果与界面细节，对设计品质有较高要求。 3）具备产品思维： 能够理解功能需求与使用场景，将复杂信息转化为清晰、美观、易用的产品界面。 4）熟悉设计工具与组件化方法： 熟练使用 Figma，掌握 Auto Layout、Components、Variants 等功能，理解 Design System 的基本逻辑。 5）高效执行与协作： 具备良好的动手能力与设计交付意识，能够在明确方向下独立推进设计任务，并与产品、研发有效沟通。 6）主动探索与持续学习： 对 AI 技术及数字产品保持好奇，善于交流、接受反馈，关注设计细节并…",
+      "kind": "position",
+      "domain": "人文文体",
+      "origin": "existing",
+      "previousId": "opp-mt-yg4f5u",
+      "sources": [
+        "feed",
+        "meituan"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-7kcfut",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "商科",
+      "title": "北京-CLC-到餐-轻快餐供给数据实习生",
+      "spotlightHook": "运营类实习，北京",
+      "fitWho": "内容 / 活动 / 增长运营",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-09",
+      "deadlineKind": "reference",
+      "deadlineText": "参考截止 2027-01-09",
+      "status": "open",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4986735243&highlightType=campus",
+      "collectedAt": "2026-12-10T15:10:20.648Z",
+      "verifiedAt": "2026-12-10",
+      "company": "美团",
+      "jobId": "4986735243",
+      "platformId": null,
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "1）大学本科/研究生在读；每周实习时间不少于4天，至少实习3个月，能实习半年以上优先； 2）数学、统计学、计算机、理科等相关专业优先，熟练使用 SQL，熟悉常见数据处理工具； 3）具备良好的逻辑思维和数据处理能力，能够基于数据发现问题并支撑运营改进； 4）认真细致、责任心强，善于沟通，能够主动推动工作；",
+      "kind": "position",
+      "domain": "计算机与 AI",
+      "origin": "existing",
+      "previousId": "opp-mt-7kcfut",
+      "sources": [
+        "feed",
+        "meituan"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-uj9g9i",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "Keemart配送数据分析实习生",
+      "spotlightHook": "运营类实习，北京",
+      "fitWho": "数据 / 算法 / 研发方向",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-09",
+      "deadlineKind": "reference",
+      "deadlineText": "参考截止 2027-01-09",
+      "status": "open",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4950646460&highlightType=campus",
+      "collectedAt": "2026-12-10T15:10:20.648Z",
+      "verifiedAt": "2026-12-10",
+      "company": "美团",
+      "jobId": "4950646460",
+      "platformId": null,
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "1、本科及以上在读，统计学、数据科学、财务管理、计算机等相关专业优先。 2、数据分析能力扎实：熟练使用BI工具，具备SQL能力 ；具备良好的数据敏感度、逻辑分析能力与细心程度，能从数据中发现问题并提出建议。 3、实习期限：要求至少连续实习4个月，能够长期实习者优先。 4、细心负责，具备较强的执行力、沟通能力与数据核对意识，能在多任务环境下高效协作。",
+      "kind": "position",
+      "domain": "计算机与 AI",
+      "origin": "existing",
+      "previousId": "opp-mt-uj9g9i",
+      "sources": [
+        "feed",
+        "meituan"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-7shawl",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "招聘实习生",
+      "spotlightHook": "职能类实习，北京/成都",
+      "fitWho": "人力 / 财务 / 行政等职能",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京",
+        "成都"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-09",
+      "deadlineKind": "reference",
+      "deadlineText": "参考截止 2027-01-09",
+      "status": "open",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4957874515&highlightType=campus",
+      "collectedAt": "2026-12-10T15:10:20.648Z",
+      "verifiedAt": "2026-12-10",
+      "company": "美团",
+      "jobId": "4957874515",
+      "platformId": null,
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "1. 大学本科、研究生在读，人力资源管理、心理学、管理学等相关专业优先。 2. 具备良好的沟通能力、责任心和团队协作精神。 3. 了解并掌握AI工具的使用方式，对AI有热情。 4. 实习周期不少于3个月，每周出勤5天。",
+      "kind": "position",
+      "domain": "其他",
+      "origin": "existing",
+      "previousId": "opp-mt-7shawl",
+      "sources": [
+        "feed",
+        "meituan"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-o3k50l",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "企业业务财务BP实习生",
+      "spotlightHook": "职能类实习，北京",
+      "fitWho": "人力 / 财务 / 行政等职能",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-09",
+      "deadlineKind": "reference",
+      "deadlineText": "参考截止 2027-01-09",
+      "status": "open",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4972714654&highlightType=campus",
+      "collectedAt": "2026-12-10T15:10:20.648Z",
+      "verifiedAt": "2026-12-10",
+      "company": "美团",
+      "jobId": "4972714654",
+      "platformId": null,
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "1、大学本科及以上学历，财务、会计或相关专业背景 2、有财务BP实习经验优先 3、具备良好的沟通理解能力、认真细致、有责任心",
+      "kind": "position",
+      "domain": "商业管理",
+      "origin": "existing",
+      "previousId": "opp-mt-o3k50l",
+      "sources": [
+        "feed",
+        "meituan"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-gsoc",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "S",
+      "discipline": "理工",
+      "title": "Google Summer of Code 2027",
+      "spotlightHook": "在开源组织做三个月真实项目",
+      "shortReward": "$3,000 起",
+      "fitWho": "有真实编码项目、能写英文提案",
+      "timeCost": "3 个月远程开发，接近全职",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-04-01",
+      "officialUrl": "https://summerofcode.withgoogle.com",
+      "verifiedAt": "2026-12-07",
+      "company": "Google",
+      "domain": "计算机与 AI",
+      "internshipType": "暑期实习",
+      "kind": "position",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-04-01",
+      "previousId": "opp-gsoc",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-pwc",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "A",
+      "discipline": "商科",
+      "title": "普华永道（PwC）暑期实习",
+      "spotlightHook": "四大暑期实习，可转正",
+      "shortReward": "转正 offer",
+      "fitWho": "财会、金融、数据方向",
+      "timeCost": "网申到面试约 1 个月",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-04-15",
+      "officialUrl": "https://www.pwccn.com/zh/careers",
+      "verifiedAt": "2026-12-07",
+      "company": "",
+      "domain": "其他",
+      "internshipType": "暑期实习",
+      "kind": "position",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-04-15",
+      "previousId": "opp-pwc",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-ey",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "A",
+      "discipline": "商科",
+      "title": "安永（EY）校园招聘与实习",
+      "spotlightHook": "安永校园招聘与实习通道",
+      "shortReward": "实习 + 转正",
+      "fitWho": "财会、审计、咨询方向",
+      "timeCost": "网申到面试约 1 个月",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-04-30",
+      "officialUrl": "https://www.ey.com/zh_cn/careers",
+      "verifiedAt": "2026-12-07",
+      "company": "",
+      "domain": "其他",
+      "internshipType": "实习",
+      "kind": "entry",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-04-30",
+      "previousId": "opp-ey",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-deloitte",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "A",
+      "discipline": "商科",
+      "title": "德勤（Deloitte）校园招聘与实习",
+      "spotlightHook": "德勤校园招聘与实习项目",
+      "shortReward": "实习 + 转正",
+      "fitWho": "财会、咨询、数据分析方向",
+      "timeCost": "网申到面试约 1 个月",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-04-30",
+      "officialUrl": "https://www.deloitte.com/cn/zh/careers.html",
+      "verifiedAt": "2026-12-07",
+      "company": "",
+      "domain": "其他",
+      "internshipType": "实习",
+      "kind": "entry",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-04-30",
+      "previousId": "opp-deloitte",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-kpmg",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "A",
+      "discipline": "商科",
+      "title": "毕马威（KPMG）校园招聘与实习",
+      "spotlightHook": "毕马威校园招聘与实习",
+      "shortReward": "实习 + 转正",
+      "fitWho": "财会、审计、咨询方向",
+      "timeCost": "网申到面试约 1 个月",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-04-30",
+      "officialUrl": "https://kpmg.com/cn/zh/careers/campus.html",
+      "verifiedAt": "2026-12-07",
+      "company": "",
+      "domain": "其他",
+      "internshipType": "实习",
+      "kind": "entry",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-04-30",
+      "previousId": "opp-kpmg",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-tencent",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "A",
+      "discipline": "综合",
+      "title": "腾讯校园招聘与实习",
+      "spotlightHook": "腾讯校招与实习官方入口",
+      "shortReward": "实习 offer",
+      "fitWho": "技术、产品、设计、运营方向",
+      "timeCost": "按岗位投递，笔试面试",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-05-31",
+      "officialUrl": "https://join.qq.com/post.html",
+      "verifiedAt": "2026-12-07",
+      "company": "腾讯",
+      "domain": "其他",
+      "internshipType": "实习",
+      "kind": "entry",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-05-31",
+      "previousId": "opp-tencent",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-bytedance",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "A",
+      "discipline": "综合",
+      "title": "字节跳动校园招聘与实习",
+      "spotlightHook": "字节跳动校园招聘入口",
+      "shortReward": "实习 offer",
+      "fitWho": "技术、产品、运营方向",
+      "timeCost": "按岗位投递，笔试面试",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-05-31",
+      "officialUrl": "https://jobs.bytedance.com/campus",
+      "verifiedAt": "2026-12-07",
+      "company": "字节跳动",
+      "domain": "其他",
+      "internshipType": "实习",
+      "kind": "entry",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-05-31",
+      "previousId": "opp-bytedance",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-csc",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "A",
+      "discipline": "综合",
+      "title": "国家留学基金委 · 国际组织实习",
+      "spotlightHook": "到国际组织实习的官方通道",
+      "shortReward": "资助 + 实习",
+      "fitWho": "外语好、想去国际组织",
+      "timeCost": "按岗位，3~12 个月",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "deadline": "2027-06-30",
+      "officialUrl": "https://www.csc.edu.cn/article/4186",
+      "verifiedAt": "2026-12-07",
+      "company": "",
+      "domain": "其他",
+      "internshipType": "实习",
+      "kind": "position",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-06-30",
+      "previousId": "opp-csc",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-t2al8i",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "自动驾驶数据开发实习生",
+      "spotlightHook": "技术类实习，多城市可投",
+      "fitWho": "计算机 / 软件 / 算法方向",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-06",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4971097881&highlightType=campus",
+      "verifiedAt": "2026-12-07",
+      "company": "美团",
+      "domain": "计算机与 AI",
+      "internshipType": "实习",
+      "kind": "position",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-06",
+      "previousId": "opp-mt-t2al8i",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-dia09h",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "基座大模型研究分析实习生",
+      "spotlightHook": "技术类实习，多城市可投",
+      "fitWho": "计算机 / 软件 / 算法方向",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "上海",
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-06",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2995805692&highlightType=campus",
+      "verifiedAt": "2026-12-07",
+      "company": "美团",
+      "domain": "计算机与 AI",
+      "internshipType": "实习",
+      "kind": "position",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-06",
+      "previousId": "opp-mt-dia09h",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-eq5rfy",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "商科",
+      "title": "产品经理",
+      "spotlightHook": "产品类实习，多城市可投",
+      "fitWho": "有产品思维与需求分析能力",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-06",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4912472447&highlightType=campus",
+      "verifiedAt": "2026-12-07",
+      "company": "美团",
+      "domain": "创新实践",
+      "internshipType": "实习",
+      "kind": "position",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-06",
+      "previousId": "opp-mt-eq5rfy",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null,
+      "suspectedDuplicate": true
+    },
+    {
+      "id": "opp-mt-acrx5p",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "设计",
+      "title": "美团体验研究实习生",
+      "spotlightHook": "设计类实习，多城市可投",
+      "fitWho": "UI / 视觉 / 交互设计方向",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-06",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4973520357&highlightType=campus",
+      "verifiedAt": "2026-12-07",
+      "company": "美团",
+      "domain": "其他",
+      "internshipType": "实习",
+      "kind": "position",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-06",
+      "previousId": "opp-mt-acrx5p",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-mt-9aviwr",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "商科",
+      "title": "产品运营实习生",
+      "spotlightHook": "运营类实习，多城市可投",
+      "fitWho": "内容 / 活动 / 增长运营",
+      "timeCost": "3~6 个月实习",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-06",
+      "officialUrl": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4965652444&highlightType=campus",
+      "verifiedAt": "2026-12-07",
+      "company": "美团",
+      "domain": "商业管理",
+      "internshipType": "实习",
+      "kind": "position",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-06",
+      "previousId": "opp-mt-9aviwr",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-gd-zhanchi",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "广东“展翅计划”大学生就业创业行动",
+      "spotlightHook": "广东大学生实习就业对接计划",
+      "shortReward": "实习 + 补贴",
+      "fitWho": "广东高校在读或粤籍返乡大学生",
+      "timeCost": "线上建档，按岗位投递",
+      "regions": [
+        "广东"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-06-30",
+      "officialUrl": "https://www.gdcyl.org/xxb/ShowArticle.asp?ArticleID=254954",
+      "verifiedAt": "2026-12-07",
+      "company": "广东共青团",
+      "domain": "创新实践",
+      "internshipType": "实习",
+      "kind": "position",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "origin": "existing",
+      "status": "open",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-06-30",
+      "previousId": "opp-gd-zhanchi",
+      "sources": [
+        "feed"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-tcjmqp",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "BJ养老金与精算咨询实习生",
+      "spotlightHook": "韦莱韬悦 · 北京实习",
+      "fitWho": "本科，每周 4 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-07",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-07",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_kitlpr3hoblu",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "韦莱韬悦",
+      "jobId": null,
+      "platformId": "inn_kitlpr3hoblu",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 4 天；实习 6 个月",
+      "degree": "本科",
+      "daysPerWeek": 4,
+      "months": 6,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-tcjmqp",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-ulkvqa",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "GZ养老金与精算咨询实习生",
+      "spotlightHook": "韦莱韬悦 · 广州实习",
+      "fitWho": "硕士，每周 4 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "广州"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-07",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-07",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_wqufgbaukoxf",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "韦莱韬悦",
+      "jobId": null,
+      "platformId": "inn_wqufgbaukoxf",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "硕士；每周到岗 4 天；实习 6 个月",
+      "degree": "硕士",
+      "daysPerWeek": 4,
+      "months": 6,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-ulkvqa",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-i7hvrc",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "海外运营实习生-发行商方向",
+      "spotlightHook": "回声游戏 · 北京实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-03-11",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-03-11",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_prhshwlqiiop",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "回声游戏",
+      "jobId": null,
+      "platformId": "inn_prhshwlqiiop",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 6 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 6,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-i7hvrc",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-wal0dr",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "市场部MBA实习生",
+      "spotlightHook": "LHH FESCO · 上海实习",
+      "fitWho": "硕士，每周 4 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-07-02",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-07-02",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_lbubt7pdoq9x",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "LHH FESCO",
+      "jobId": null,
+      "platformId": "inn_lbubt7pdoq9x",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "硕士；每周到岗 4 天；实习 3 个月",
+      "degree": "硕士",
+      "daysPerWeek": 4,
+      "months": 3,
+      "salaryText": "250-300 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-wal0dr",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-q65rp6",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "全球奖酬数据咨询实习",
+      "spotlightHook": "韦莱韬悦 · 深圳实习",
+      "fitWho": "本科，每周 3 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "深圳"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-07",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-07",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_v4kgntrribja",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "韦莱韬悦",
+      "jobId": null,
+      "platformId": "inn_v4kgntrribja",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 3 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 3,
+      "months": 3,
+      "salaryText": "150-200 元/天",
+      "domain": "计算机与 AI",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-q65rp6",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-nmc56u",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "人力资本咨询实习",
+      "spotlightHook": "韦莱韬悦 · 北京实习",
+      "fitWho": "本科，每周 3 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-07",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-07",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_bn6gp7iclc7r",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "韦莱韬悦",
+      "jobId": null,
+      "platformId": "inn_bn6gp7iclc7r",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 3 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 3,
+      "months": 3,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-nmc56u",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-inolrw",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "养老金与精算咨询实习生",
+      "spotlightHook": "韦莱韬悦 · 上海实习",
+      "fitWho": "本科，每周 4 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-07",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-07",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_whqymy50en4q",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "韦莱韬悦",
+      "jobId": null,
+      "platformId": "inn_whqymy50en4q",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 4 天；实习 6 个月",
+      "degree": "本科",
+      "daysPerWeek": 4,
+      "months": 6,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-inolrw",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-yollgc",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "人力资本咨询实习",
+      "spotlightHook": "韦莱韬悦 · 上海实习",
+      "fitWho": "本科，每周 3 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-07",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-07",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_llhemoyslvdg",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "韦莱韬悦",
+      "jobId": null,
+      "platformId": "inn_llhemoyslvdg",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 3 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 3,
+      "months": 3,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-yollgc",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-f2bexe",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "行政实习生",
+      "spotlightHook": "富士胶片 · 上海实习",
+      "fitWho": "本科，每周 4 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2026-12-31",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_xgti9wrhtvpr",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "富士胶片",
+      "jobId": null,
+      "platformId": "inn_xgti9wrhtvpr",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 4 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 4,
+      "months": 3,
+      "salaryText": "150-150 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-f2bexe",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-rjngou",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "商科",
+      "title": "财务实习生",
+      "spotlightHook": "富士胶片 · 上海实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2026-12-31",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_9ngxyrrwq61t",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "富士胶片",
+      "jobId": null,
+      "platformId": "inn_9ngxyrrwq61t",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 3,
+      "salaryText": "150-150 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-rjngou",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-1oxj8d",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "质量实习生",
+      "spotlightHook": "LHH FESCO · 天津实习",
+      "fitWho": "本科，每周 3 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "天津"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-07-01",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-07-01",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_6lqk2fjb8tud",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "LHH FESCO",
+      "jobId": null,
+      "platformId": "inn_6lqk2fjb8tud",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 3 天；实习 6 个月",
+      "degree": "本科",
+      "daysPerWeek": 3,
+      "months": 6,
+      "salaryText": "200-200 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-1oxj8d",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-x4wf72",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "商科",
+      "title": "Human Resources Intern 人力资源实习生",
+      "spotlightHook": "MHD 酩悦轩尼诗 · 上海实习",
+      "fitWho": "本科，每周 4 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2026-12-31",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_navxv7pnkp5x",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "MHD 酩悦轩尼诗",
+      "jobId": null,
+      "platformId": "inn_navxv7pnkp5x",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 4 天；实习 6 个月",
+      "degree": "本科",
+      "daysPerWeek": 4,
+      "months": 6,
+      "salaryText": "150-150 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-x4wf72",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-76uv60",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "商务拓展实习生（B端企业合作方向）",
+      "spotlightHook": "青年创业就业发展平台 · 杭州实习",
+      "fitWho": "不限，每周 5 天",
+      "timeCost": "2 个月",
+      "regions": [
+        "杭州"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-03-05",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-03-05",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_lxls7cjgxnfv",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "青年创业就业发展平台",
+      "jobId": null,
+      "platformId": "inn_lxls7cjgxnfv",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "不限；每周到岗 5 天；实习 2 个月",
+      "degree": "不限",
+      "daysPerWeek": 5,
+      "months": 2,
+      "salaryText": "薪资见详情",
+      "domain": "创新实践",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-76uv60",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-g6ueb2",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "猎头实习生-人工智能 AI/新能源/奢侈品零售等方向（可留用）",
+      "spotlightHook": "RecruitFirst · 上海实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-05",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-05",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_b1wfym6fukbf",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "RecruitFirst",
+      "jobId": null,
+      "platformId": "inn_b1wfym6fukbf",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 3,
+      "salaryText": "120-150 元/天",
+      "domain": "计算机与 AI",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-g6ueb2",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-o0vzh2",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "公关实习生",
+      "spotlightHook": "释宣公关 · 上海实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-05",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-05",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_i2ecf5bfecie",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "释宣公关",
+      "jobId": null,
+      "platformId": "inn_i2ecf5bfecie",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 3,
+      "salaryText": "150-180 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-o0vzh2",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-zgct4s",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "外资大客户企业求职猎头顾问实习生",
+      "spotlightHook": "优才智人力资源咨询 · 杭州实习",
+      "fitWho": "本科，每周 3 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "杭州"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-11",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-11",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_vcmn5niriold",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "优才智人力资源咨询",
+      "jobId": null,
+      "platformId": "inn_vcmn5niriold",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 3 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 3,
+      "months": 3,
+      "salaryText": "120-150 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-zgct4s",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-ijk8v1",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "数据及人群运营实习",
+      "spotlightHook": "合斯满 · 南京实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "南京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-11-26",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-11-26",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_58qgjujx3pum",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "合斯满",
+      "jobId": null,
+      "platformId": "inn_58qgjujx3pum",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 3,
+      "salaryText": "100-150 元/天",
+      "domain": "计算机与 AI",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-ijk8v1",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-9p78we",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "【急招】招聘实习生_猎头顾问助理",
+      "spotlightHook": "HRnetOne · 广州实习",
+      "fitWho": "本科，每周 3 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "广州"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2026-12-31",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_swqefkbojiob",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "HRnetOne",
+      "jobId": null,
+      "platformId": "inn_swqefkbojiob",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 3 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 3,
+      "months": 3,
+      "salaryText": "120-150 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-9p78we",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-imipym",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "运维技术实习生",
+      "spotlightHook": "华西集采 · 成都实习",
+      "fitWho": "本科，每周 4 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "成都"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-03-05",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-03-05",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_z7p1gmwle6hz",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "华西集采",
+      "jobId": null,
+      "platformId": "inn_z7p1gmwle6hz",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 4 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 4,
+      "months": 3,
+      "salaryText": "薪资见详情",
+      "domain": "计算机与 AI",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-imipym",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-t3lc51",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "咨询项目实习生-base南通",
+      "spotlightHook": "中智咨询 · 南通实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "2 个月",
+      "regions": [
+        "南通"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-08-01",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-08-01",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_gze493cfls5d",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "中智咨询",
+      "jobId": null,
+      "platformId": "inn_gze493cfls5d",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 2 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 2,
+      "salaryText": "120-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-t3lc51",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-njvj6p",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "业务结算实习生",
+      "spotlightHook": "华西集采 · 成都实习",
+      "fitWho": "不限，每周 5 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "成都"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-03-05",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-03-05",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_anwicvxm0xmi",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "华西集采",
+      "jobId": null,
+      "platformId": "inn_anwicvxm0xmi",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "不限；每周到岗 5 天；实习 3 个月",
+      "degree": "不限",
+      "daysPerWeek": 5,
+      "months": 3,
+      "salaryText": "薪资见详情",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-njvj6p",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-4nuv75",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "设计",
+      "title": "A.O.史密斯电商-短视频剪辑实习生",
+      "spotlightHook": "合斯满 · 南京实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "南京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-11-26",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-11-26",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_dqosjviq1bqv",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "合斯满",
+      "jobId": null,
+      "platformId": "inn_dqosjviq1bqv",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 3,
+      "salaryText": "100-120 元/天",
+      "domain": "人文文体",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-4nuv75",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-wrxgko",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "运营实习生",
+      "spotlightHook": "滞宝堂平台 · 上海实习",
+      "fitWho": "本科，每周 4 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-08-15",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-08-15",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_kosk1wvtznr0",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "滞宝堂平台",
+      "jobId": null,
+      "platformId": "inn_kosk1wvtznr0",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 4 天；实习 6 个月",
+      "degree": "本科",
+      "daysPerWeek": 4,
+      "months": 6,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-wrxgko",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-g6n738",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "商科",
+      "title": "投资实习生",
+      "spotlightHook": "松禾资本 · 深圳实习",
+      "fitWho": "硕士，每周 4 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "深圳"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-31",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-31",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_urv6kgccemn3",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "松禾资本",
+      "jobId": null,
+      "platformId": "inn_urv6kgccemn3",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "硕士；每周到岗 4 天；实习 3 个月",
+      "degree": "硕士",
+      "daysPerWeek": 4,
+      "months": 3,
+      "salaryText": "100-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-g6n738",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-2mqou7",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "猎头助理实习生SourcingAssistant",
+      "spotlightHook": "PERSOLYC · 上海实习",
+      "fitWho": "本科，每周 3 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2026-12-31",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_rdjebmxbrfdw",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "PERSOLYC",
+      "jobId": null,
+      "platformId": "inn_rdjebmxbrfdw",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 3 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 3,
+      "months": 3,
+      "salaryText": "150-150 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-2mqou7",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-m7e6ch",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "商务运营实习",
+      "spotlightHook": "LHH FESCO · 上海实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-02-13",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-02-13",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_olbcda4hn5ex",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "LHH FESCO",
+      "jobId": null,
+      "platformId": "inn_olbcda4hn5ex",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 6 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 6,
+      "salaryText": "200-300 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-m7e6ch",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-ac95et",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "茶文化管培生 实习+就业",
+      "spotlightHook": "玉柳门文化传媒 · 成都实习",
+      "fitWho": "大专，每周 6 天",
+      "timeCost": "8 个月",
+      "regions": [
+        "成都"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-12-01",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-12-01",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_9vgbr4pftrby",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "玉柳门文化传媒",
+      "jobId": null,
+      "platformId": "inn_9vgbr4pftrby",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "大专；每周到岗 6 天；实习 8 个月",
+      "degree": "大专",
+      "daysPerWeek": 6,
+      "months": 8,
+      "salaryText": "100-120 元/天",
+      "domain": "创新实践",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-ac95et",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-nzpid1",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "小红书 AI 内容运营实习生（线上/线下）",
+      "spotlightHook": "曼朗医疗 · 广州实习",
+      "fitWho": "不限，每周 5 天",
+      "timeCost": "2 个月",
+      "regions": [
+        "广州"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-09-08",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-09-08",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_1ydg2wzzvymy",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "曼朗医疗",
+      "jobId": null,
+      "platformId": "inn_1ydg2wzzvymy",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "不限；每周到岗 5 天；实习 2 个月",
+      "degree": "不限",
+      "daysPerWeek": 5,
+      "months": 2,
+      "salaryText": "薪资见详情",
+      "domain": "科学健康",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-nzpid1",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-iizq91",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "CEE intern",
+      "spotlightHook": "斯凯孚（中国）有限公司 · 上海实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-06-19",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-06-19",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_ja2u2cn6wsr2",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "斯凯孚（中国）有限公司",
+      "jobId": null,
+      "platformId": "inn_ja2u2cn6wsr2",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 6 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 6,
+      "salaryText": "150-200 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-iizq91",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-neerb2",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "企业咨询实习生（南宁项目）",
+      "spotlightHook": "中大咨询集团 · 南宁实习",
+      "fitWho": "硕士，每周 5 天",
+      "timeCost": "2 个月",
+      "regions": [
+        "南宁"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-03-19",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-03-19",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_2ggjdpyc3eks",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "中大咨询集团",
+      "jobId": null,
+      "platformId": "inn_2ggjdpyc3eks",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "硕士；每周到岗 5 天；实习 2 个月",
+      "degree": "硕士",
+      "daysPerWeek": 5,
+      "months": 2,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-neerb2",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-y4e663",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "产品与用户运营实习生-网约车-MJ020814",
+      "spotlightHook": "滴滴 · 北京实习",
+      "fitWho": "本科，每周 4 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2026-12-30",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2026-12-30",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_ph18ko7b5pxt",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "滴滴",
+      "jobId": null,
+      "platformId": "inn_ph18ko7b5pxt",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 4 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 4,
+      "months": 3,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-y4e663",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-8q0bs5",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "企业传播-实习生",
+      "spotlightHook": "Allison 励尚公关 · 上海实习",
+      "fitWho": "硕士，每周 5 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-05-13",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-05-13",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_jdxxcuiu0wvf",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "Allison 励尚公关",
+      "jobId": null,
+      "platformId": "inn_jdxxcuiu0wvf",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "硕士；每周到岗 5 天；实习 3 个月",
+      "degree": "硕士",
+      "daysPerWeek": 5,
+      "months": 3,
+      "salaryText": "120-150 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-8q0bs5",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-xi72jq",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "产品与用户运营实习生-代驾事业部-MJ020874",
+      "spotlightHook": "滴滴 · 北京实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2026-12-30",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2026-12-30",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_hsxyptwujrjx",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "滴滴",
+      "jobId": null,
+      "platformId": "inn_hsxyptwujrjx",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 6 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 6,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-xi72jq",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-fkn75j",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "行政实习生",
+      "spotlightHook": "投中资本 · 上海实习",
+      "fitWho": "本科，每周 4 天",
+      "timeCost": "4 个月",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-08-29",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-08-29",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_1sithje4rdzk",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "投中资本",
+      "jobId": null,
+      "platformId": "inn_1sithje4rdzk",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 4 天；实习 4 个月",
+      "degree": "本科",
+      "daysPerWeek": 4,
+      "months": 4,
+      "salaryText": "120-120 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-fkn75j",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-q2i61u",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "商科",
+      "title": "法务实习生",
+      "spotlightHook": "建广资产 · 北京实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-06-17",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-06-17",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_urmm40dzybey",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "建广资产",
+      "jobId": null,
+      "platformId": "inn_urmm40dzybey",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 3,
+      "salaryText": "100-200 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-q2i61u",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-j1h0bs",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "理工",
+      "title": "【高薪坐班】国产芯片高新企业技术实习生｜储备干部包带教|月8000+",
+      "spotlightHook": "数语筑企智能科技有限公司 · 深圳实习",
+      "fitWho": "大专，每周 5 天",
+      "timeCost": "6 个月",
+      "regions": [
+        "深圳"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2027-01-08",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2027-01-08",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_hztwpsagvfuy",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "数语筑企智能科技有限公司",
+      "jobId": null,
+      "platformId": "inn_hztwpsagvfuy",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "大专；每周到岗 5 天；实习 6 个月",
+      "degree": "大专",
+      "daysPerWeek": 5,
+      "months": 6,
+      "salaryText": "250-400 元/天",
+      "domain": "其他",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-j1h0bs",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    },
+    {
+      "id": "opp-sxs-czso8t",
+      "channel": "opportunity",
+      "subType": "实习",
+      "grade": "B",
+      "discipline": "综合",
+      "title": "星财富-项目实习生",
+      "spotlightHook": "复星恒利证券 · 长沙实习",
+      "fitWho": "本科，每周 5 天",
+      "timeCost": "3 个月",
+      "regions": [
+        "长沙"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "deadline": "2026-12-30",
+      "deadlineKind": "official",
+      "deadlineText": "截止 2026-12-30",
+      "status": "open",
+      "officialUrl": "https://www.shixiseng.com/intern/inn_1kfo6fvjfim0",
+      "collectedAt": "2026-12-10T15:10:33.577Z",
+      "verifiedAt": "2026-12-10",
+      "company": "复星恒利证券",
+      "jobId": null,
+      "platformId": "inn_1kfo6fvjfim0",
+      "source": "feed",
+      "sourceLabel": "站内已有",
+      "internshipType": "实习",
+      "requirements": "本科；每周到岗 5 天；实习 3 个月",
+      "degree": "本科",
+      "daysPerWeek": 5,
+      "months": 3,
+      "salaryText": "150-200 元/天",
+      "domain": "商业管理",
+      "kind": "position",
+      "origin": "existing",
+      "previousId": "opp-sxs-czso8t",
+      "sources": [
+        "feed",
+        "shixiseng"
+      ],
+      "alternateUrl": null
+    }
+  ],
+  "opensource": [
+    {
+      "id": "os-402b81",
+      "channel": "opensource",
+      "name": "TokenEconomizer",
+      "repoFullName": "microsoft/TokenEconomizer",
+      "description": "给编码智能体做黑盒成本控制，按经验自动调花费",
+      "spotlightHook": "Python · MIT",
+      "stars": 8434,
+      "starsFetchedAt": "2026-12-07",
+      "language": "Python",
+      "license": "MIT",
+      "repoUrl": "https://github.com/microsoft/TokenEconomizer"
+    },
+    {
+      "id": "os-473s4j",
+      "channel": "opensource",
+      "name": "nod",
+      "repoFullName": "n8n-io/nod",
+      "description": "自带电脑的个人 AI 助理，可自主操作桌面完成任务",
+      "spotlightHook": "TypeScript · Apache-2.0",
+      "stars": 7003,
+      "starsFetchedAt": "2026-12-07",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "repoUrl": "https://github.com/n8n-io/nod"
+    },
+    {
+      "id": "os-kycnro",
+      "channel": "opensource",
+      "name": "opengame",
+      "repoFullName": "nexu-io/opengame",
+      "description": "面向 Unity / Unreal 的超级游戏智能体，自动搭玩法",
+      "spotlightHook": "TypeScript · Apache-2.0",
+      "stars": 5864,
+      "starsFetchedAt": "2026-12-07",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "repoUrl": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "id": "os-k2k6az",
+      "channel": "opensource",
+      "name": "TwinDesk",
+      "repoFullName": "InukaAsith/TwinDesk",
+      "description": "把电脑与手机并成一张办公桌，跨设备协同操作",
+      "spotlightHook": "JavaScript · GPL-3.0",
+      "stars": 5853,
+      "starsFetchedAt": "2026-12-07",
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "repoUrl": "https://github.com/InukaAsith/TwinDesk"
+    },
+    {
+      "id": "os-aujggk",
+      "channel": "opensource",
+      "name": "rustyfiles",
+      "repoFullName": "gelenmedya/rustyfiles",
+      "description": "Windows / macOS 上的极速文件管理器",
+      "spotlightHook": "Rust · MIT",
+      "stars": 4083,
+      "starsFetchedAt": "2026-12-07",
+      "language": "Rust",
+      "license": "MIT",
+      "repoUrl": "https://github.com/gelenmedya/rustyfiles"
+    },
+    {
+      "id": "os-99cevk",
+      "channel": "opensource",
+      "name": "easyread",
+      "repoFullName": "Edwardxlai/easyread",
+      "description": "英文论文一键翻中文，PDF 对照且可边读边问 AI",
+      "spotlightHook": "Python · MIT",
+      "stars": 1489,
+      "starsFetchedAt": "2026-12-07",
+      "language": "Python",
+      "license": "MIT",
+      "repoUrl": "https://github.com/Edwardxlai/easyread"
+    },
+    {
+      "id": "os-tlndw2",
+      "channel": "opensource",
+      "name": "open-artifacts",
+      "repoFullName": "openartifactsai/open-artifacts",
+      "description": "不绑定模型与智能体的本地化产物库，随时取用",
+      "spotlightHook": "TypeScript · Apache-2.0",
+      "stars": 1063,
+      "starsFetchedAt": "2026-12-07",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "repoUrl": "https://github.com/openartifactsai/open-artifacts"
+    },
+    {
+      "id": "os-gyx2p4",
+      "channel": "opensource",
+      "name": "gpucanvas",
+      "repoFullName": "berkantay/gpucanvas",
+      "description": "在无限画布上实时渲染数千个 DOM 节点",
+      "spotlightHook": "TypeScript · MIT",
+      "stars": 581,
+      "starsFetchedAt": "2026-12-07",
+      "language": "TypeScript",
+      "license": "MIT",
+      "repoUrl": "https://github.com/berkantay/gpucanvas"
+    },
+    {
+      "id": "os-hkupzb",
+      "channel": "opensource",
+      "name": "papilot",
+      "repoFullName": "PapilotAI/papilot",
+      "description": "带批注、比对与 Overleaf 同步的 AI LaTeX 编辑器",
+      "spotlightHook": "TypeScript · MIT",
+      "stars": 503,
+      "starsFetchedAt": "2026-12-07",
+      "language": "TypeScript",
+      "license": "MIT",
+      "repoUrl": "https://github.com/PapilotAI/papilot"
+    },
+    {
+      "id": "os-typst",
+      "channel": "opensource",
+      "name": "Typst",
+      "repoFullName": "typst/typst",
+      "description": "现代排版系统，写论文与文档像写代码",
+      "spotlightHook": "比 LaTeX 更好上手的排版工具",
+      "stars": 57788,
+      "starsFetchedAt": "2026-12-07",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "repoUrl": "https://github.com/typst/typst"
+    },
+    {
+      "id": "os-siyuan",
+      "channel": "opensource",
+      "name": "SiYuan",
+      "repoFullName": "siyuan-note/siyuan",
+      "description": "本地优先的块级笔记，支持双链与大纲",
+      "spotlightHook": "本地优先、可离线同步的双链笔记",
+      "stars": 47567,
+      "starsFetchedAt": "2026-12-07",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "repoUrl": "https://github.com/siyuan-note/siyuan"
+    },
+    {
+      "id": "os-ollama",
+      "channel": "opensource",
+      "name": "Ollama",
+      "repoFullName": "ollama/ollama",
+      "description": "一条命令在本地跑起开源大模型",
+      "spotlightHook": "本地一键跑大模型，隐私不外泄",
+      "stars": 189387,
+      "starsFetchedAt": "2026-12-07",
+      "language": "Go",
+      "license": "MIT",
+      "repoUrl": "https://github.com/ollama/ollama"
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-bili-62skwq",
+      "channel": "video",
+      "title": "【漫士】所以，到底啥是黎曼猜想？怎么解决的？",
+      "speaker": "漫士沉思录",
+      "platform": "哔哩哔哩",
+      "durationSec": 5438,
+      "access": "cn_direct",
+      "takeaways": [
+        "给我做自闭了",
+        "几乎是上课的级别",
+        "我真的是完整把复变函数"
+      ],
+      "spotlightHook": "知识区高分长视频，值得一看",
+      "url": "https://www.bilibili.com/video/BV1pB15zkET9"
+    },
+    {
+      "id": "vid-bili-z53m3o",
+      "channel": "video",
+      "title": "【文海激流】中国卡车司机——五年调研、161万字的《中国卡车司机调查报告》，讲述了什么？",
+      "speaker": "温竣岩",
+      "platform": "哔哩哔哩",
+      "durationSec": 3482,
+      "access": "cn_direct",
+      "takeaways": [
+        "2020年7月",
+        "歌手张茜发布歌曲《用力活着》",
+        "这首普通的歌因其节奏和歌词"
+      ],
+      "spotlightHook": "知识区高分长视频，值得一看",
+      "url": "https://www.bilibili.com/video/BV1Fx14zgEPn"
+    },
+    {
+      "id": "vid-bili-bths9c",
+      "channel": "video",
+      "title": "震撼世界的72天：巴黎公社为何爆发？又为何失败？【历史调研室71】",
+      "speaker": "历史调研室",
+      "platform": "哔哩哔哩",
+      "durationSec": 3081,
+      "access": "cn_direct",
+      "takeaways": [
+        "梳理关键历史脉络",
+        "还原事件前因后果",
+        "给出当代启示"
+      ],
+      "spotlightHook": "知识区高分长视频，值得一看",
+      "url": "https://www.bilibili.com/video/BV1BtZJYBE4G"
+    },
+    {
+      "id": "vid-bili-p15svt",
+      "channel": "video",
+      "title": "【十大产业】中国石化产业：最深的道路，最后的顽石（下）",
+      "speaker": "温竣岩",
+      "platform": "哔哩哔哩",
+      "durationSec": 3255,
+      "access": "cn_direct",
+      "takeaways": [
+        "纵观人类文明",
+        "所有的发展都沿着一个词前进",
+        "猿人开始思考更深的问题"
+      ],
+      "spotlightHook": "知识区高分长视频，值得一看",
+      "url": "https://www.bilibili.com/video/BV1tDZJYXEJH"
+    },
+    {
+      "id": "vid-bili-zbl72c",
+      "channel": "video",
+      "title": "白莲教为何能打断大清盛世？【近代的前夜】",
+      "speaker": "御史房",
+      "platform": "哔哩哔哩",
+      "durationSec": 1523,
+      "access": "cn_direct",
+      "takeaways": [
+        "本期视频参考文献",
+        "1.（清）赵尔巽 等",
+        "卷十四《高宗本纪五》"
+      ],
+      "spotlightHook": "知识区高分长视频，值得一看",
+      "url": "https://www.bilibili.com/video/BV1kXZBYPEZb"
+    },
+    {
+      "id": "vid-bili-u2twxw",
+      "channel": "video",
+      "title": "不懈努力迎来转机，MH370重启搜寻",
+      "speaker": "诗食史事",
+      "platform": "哔哩哔哩",
+      "durationSec": 1224,
+      "access": "cn_direct",
+      "takeaways": [
+        "梳理核心概念",
+        "讲清关键结论",
+        "给出可落地的方法"
+      ],
+      "spotlightHook": "知识区高分长视频，值得一看",
+      "url": "https://www.bilibili.com/video/BV1UHZqYiEgU"
+    },
+    {
+      "id": "vid-bili-bu9r7n",
+      "channel": "video",
+      "title": "激荡四十年番外篇（上）：一个90后的千禧之梦",
+      "speaker": "猛士团_",
+      "platform": "哔哩哔哩",
+      "durationSec": 2338,
+      "access": "cn_direct",
+      "takeaways": [
+        "看看我们走过了怎样一条路",
+        "选题分上下两期",
+        "梳理核心概念"
+      ],
+      "spotlightHook": "知识区高分长视频，值得一看",
+      "url": "https://www.bilibili.com/video/BV1RFoSYLETz"
+    },
+    {
+      "id": "vid-bili-t4c9m5",
+      "channel": "video",
+      "title": "在敌人的桅杆上投弹！用跳弹轰炸打出的逆天战损比：俾斯麦海海战",
+      "speaker": "克利咕咕兰",
+      "platform": "哔哩哔哩",
+      "durationSec": 1594,
+      "access": "cn_direct",
+      "takeaways": [
+        "梳理核心概念",
+        "讲清关键结论",
+        "给出可落地的方法"
+      ],
+      "spotlightHook": "知识区高分长视频，值得一看",
+      "url": "https://www.bilibili.com/video/BV1s3fAYuEo1"
+    },
+    {
+      "id": "vid-bili-rk0rvu",
+      "channel": "video",
+      "title": "一群疯子的呼啸山庄，到底讲了啥-一口气看懂《呼啸山庄》",
+      "speaker": "1379观察员",
+      "platform": "哔哩哔哩",
+      "durationSec": 1234,
+      "access": "cn_direct",
+      "takeaways": [
+        "世界从不缺狂风",
+        "缺的是逆风生长的种子",
+        "梳理核心概念"
+      ],
+      "spotlightHook": "知识区高分长视频，值得一看",
+      "url": "https://www.bilibili.com/video/BV1QFZhY4EY9"
+    },
+    {
+      "id": "vid-ai-dilemma",
+      "channel": "video",
+      "title": "The A.I. Dilemma：AI 的双刃剑",
+      "speaker": "Tristan Harris & Aza Raskin",
+      "platform": "TED",
+      "durationSec": 4020,
+      "access": "vpn_required",
+      "takeaways": [
+        "AI 能力与社会风险",
+        "注意力经济与对齐",
+        "普通人如何应对"
+      ],
+      "spotlightHook": "从两面看 AI 的克制观点",
+      "url": "https://www.youtube.com/watch?v=xoVJKj8lcNQ"
+    },
+    {
+      "id": "vid-karpathy-gpt",
+      "channel": "video",
+      "title": "Let’s build GPT：从零手写 GPT",
+      "speaker": "Andrej Karpathy",
+      "platform": "YouTube",
+      "durationSec": 6980,
+      "access": "vpn_required",
+      "takeaways": [
+        "从零实现 Transformer",
+        "代码逐行讲解",
+        "理解大模型原理"
+      ],
+      "spotlightHook": "跟着大神从零手写 GPT",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY"
+    },
+    {
+      "id": "vid-karpathy-llm",
+      "channel": "video",
+      "title": "Intro to Large Language Models",
+      "speaker": "Andrej Karpathy",
+      "platform": "YouTube",
+      "durationSec": 3600,
+      "access": "vpn_required",
+      "takeaways": [
+        "大模型整体认知",
+        "训练与推理流程",
+        "一小时建立框架"
+      ],
+      "spotlightHook": "一小时建立大模型整体认知",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g"
+    }
+  ],
+  "perks": [
+    {
+      "id": "perk-gh-pack",
+      "channel": "perk",
+      "title": "GitHub Student Developer Pack",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "价值 ¥10,000+",
+      "requirement": "用学校邮箱完成学生认证",
+      "spotlightHook": "学生邮箱认证即领开发工具包",
+      "officialUrl": "https://education.github.com/pack",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-jetbrains",
+      "channel": "perk",
+      "title": "JetBrains 全系 IDE 免费",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "省 ¥1,200+/年",
+      "requirement": "学生邮箱认证，每年续期",
+      "spotlightHook": "学生认证免费领全系开发工具",
+      "officialUrl": "https://www.jetbrains.com/academy/student-pack/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-ms365",
+      "channel": "perk",
+      "title": "Microsoft 365 教育版（Office 全套）",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "高中生",
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "办公套件免费",
+      "requirement": "学校邮箱注册并完成学生验证",
+      "spotlightHook": "学校邮箱免费领办公套件",
+      "officialUrl": "https://www.microsoft.com/zh-cn/education/products/office",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-notion",
+      "channel": "perk",
+      "title": "Notion 教育版",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "Plus 免费",
+      "requirement": "学生邮箱认证",
+      "spotlightHook": "学生邮箱认证领笔记工具",
+      "officialUrl": "https://www.notion.so/product/notion-for-education",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-figma",
+      "channel": "perk",
+      "title": "Figma 教育版",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "shortSave": "专业版免费",
+      "requirement": "学生身份验证",
+      "spotlightHook": "学生身份免费领设计工具",
+      "officialUrl": "https://www.figma.com/education/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-canva",
+      "channel": "perk",
+      "title": "Canva 教育版",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "shortSave": "Pro 免费",
+      "requirement": "教师与学生均可申请认证",
+      "spotlightHook": "师生认证免费领设计工具",
+      "officialUrl": "https://www.canva.com/education/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-aliyun",
+      "channel": "perk",
+      "title": "阿里云高校计划",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "shortSave": "免费云资源",
+      "requirement": "学生认证后领取算力与课程",
+      "spotlightHook": "学生认证免费领云服务器",
+      "officialUrl": "https://developer.aliyun.com/plan/student",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-tencent-cloud",
+      "channel": "perk",
+      "title": "腾讯云校园计划",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "shortSave": "校园优惠资源",
+      "requirement": "学生身份认证后领取",
+      "spotlightHook": "学生认证领云与开发资源",
+      "officialUrl": "https://cloud.tencent.com/act/campus",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-copilot",
+      "channel": "perk",
+      "title": "GitHub Copilot 学生免费",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "免费使用",
+      "requirement": "通过 GitHub 学生认证",
+      "spotlightHook": "学生认证免费用 AI 编程助手",
+      "officialUrl": "https://github.com/features/copilot",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-apple-edu",
+      "channel": "perk",
+      "title": "Apple 教育优惠",
+      "category": "硬件出行",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "省 ¥1,500",
+      "requirement": "在读高校学生或教职员工",
+      "spotlightHook": "在读学生购机教育优惠",
+      "officialUrl": "https://www.apple.com.cn/shop/education-pricing",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-rail",
+      "channel": "perk",
+      "title": "铁路学生票优惠",
+      "category": "硬件出行",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "高中生",
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "硬座 5 折",
+      "requirement": "12306 学生资质核验，每年 4 次单程",
+      "spotlightHook": "学生资质核验享火车票折扣",
+      "officialUrl": "https://kyfw.12306.cn/otn/gonggao/student.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-beijing-transit",
+      "channel": "perk",
+      "title": "北京学生公交卡",
+      "category": "硬件出行",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "shortSave": "公交 2.5 折",
+      "requirement": "持有效学生证办理学生卡",
+      "spotlightHook": "学生卡享公交折扣",
+      "officialUrl": "https://jw.beijing.gov.cn/gxhq/tzgg_15516/202509/t20250905_4191761.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-gd-job",
+      "channel": "perk",
+      "title": "广东高校毕业生一次性求职补贴",
+      "category": "求职补贴",
+      "regions": [
+        "广东"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "3000 元/人",
+      "requirement": "毕业学年困难毕业生，线上申领",
+      "spotlightHook": "广东困难毕业生一次性求职补贴",
+      "officialUrl": "https://hrss.gd.gov.cn/gkmlpt/content/4/4924/mmpost_4924175.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-sh-job",
+      "channel": "perk",
+      "title": "上海高校毕业生求职补贴",
+      "category": "求职补贴",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "一次性补贴",
+      "requirement": "毕业年度符合条件的高校毕业生",
+      "spotlightHook": "上海毕业生一次性求职补贴",
+      "officialUrl": "https://www.shanghai.gov.cn/xbhygq/20260603/222f923ef12c4b61b5bd9f4043596a9b.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-bj-job",
+      "channel": "perk",
+      "title": "北京地区毕业生一次性求职补贴",
+      "category": "求职补贴",
+      "regions": [
+        "北京"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "1000 元/人",
+      "requirement": "毕业学年符合困难条件的毕业生",
+      "spotlightHook": "北京毕业生一次性求职补贴",
+      "officialUrl": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202407/t20240730_3762777.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-hz-life",
+      "channel": "perk",
+      "title": "杭州应届毕业生生活补贴",
+      "category": "求职补贴",
+      "regions": [
+        "浙江"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "本科 1 万元",
+      "requirement": "来杭工作并缴纳社保的应届毕业生",
+      "spotlightHook": "本科 1 万、硕士 3 万的生活补贴",
+      "officialUrl": "https://hrss.hangzhou.gov.cn/art/2025/3/3/art_1229564773_1849781.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-nj-rent",
+      "channel": "perk",
+      "title": "南京高校毕业生住房租赁补贴",
+      "category": "求职补贴",
+      "regions": [
+        "江苏"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "最高 2000/月",
+      "requirement": "在宁就业并连续参保缴费",
+      "spotlightHook": "博士每月 2000 元的租房补贴",
+      "officialUrl": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202603/t20260304_5799905.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-wh-rent",
+      "channel": "perk",
+      "title": "武汉高校毕业生租房生活补贴",
+      "category": "求职补贴",
+      "regions": [
+        "湖北"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "租金减免",
+      "requirement": "毕业 5 年内就业并缴社保",
+      "spotlightHook": "武汉毕业生租房生活补贴",
+      "officialUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202606/t20260615_2777620.shtml",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-hb-job",
+      "channel": "perk",
+      "title": "湖北高校毕业生一次性就业补贴",
+      "category": "求职补贴",
+      "regions": [
+        "湖北"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "1000 元/人",
+      "requirement": "到中小微企业就业的毕业生",
+      "spotlightHook": "湖北毕业生一次性就业补贴",
+      "officialUrl": "https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202606/t20260602_5949911.shtml",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-adobe",
+      "channel": "perk",
+      "title": "Adobe 创意云学生与教师版",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "首年约 5 折",
+      "requirement": "用学生或教师身份验证后购买",
+      "spotlightHook": "师生认证订阅创意云更划算",
+      "officialUrl": "https://www.adobe.com/creativecloud/buy/students.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-unity",
+      "channel": "perk",
+      "title": "Unity 学生版",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生"
+      ],
+      "shortSave": "免费授权",
+      "requirement": "学生身份认证后申请教育授权",
+      "spotlightHook": "学生认证免费领游戏引擎",
+      "officialUrl": "https://unity.com/products/unity-student",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-mathworks",
+      "channel": "perk",
+      "title": "MATLAB 与 Simulink 学生版",
+      "category": "软件工具",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "校园授权免费",
+      "requirement": "凭学校邮箱加入校园授权",
+      "spotlightHook": "学校授权免费装 MATLAB",
+      "officialUrl": "https://www.mathworks.com/academia/students.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-qnyz-national",
+      "channel": "perk",
+      "title": "全国青年驿站查询入口",
+      "category": "硬件出行",
+      "regions": [
+        "全国"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "求职免费住宿",
+      "requirement": "国家大学生就业服务平台查询各地驿站",
+      "spotlightHook": "求职期免费住宿一站式查询",
+      "officialUrl": "https://www.ncss.cn/qnyz/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-qnyz-shanghai",
+      "channel": "perk",
+      "title": "上海青年驿站免费入住",
+      "category": "硬件出行",
+      "regions": [
+        "上海"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "每年 15 天",
+      "requirement": "非沪籍毕业前后两年，凭面试材料申请",
+      "spotlightHook": "来沪求职可免费住 15 天",
+      "officialUrl": "https://www.shanghai.gov.cn/nw17239/20260415/5159d0974dd449348c71f679b84dec06.html",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "perk-qnyz-shenzhen",
+      "channel": "perk",
+      "title": "深圳青年驿站免费住宿",
+      "category": "硬件出行",
+      "regions": [
+        "广东"
+      ],
+      "identities": [
+        "本科生",
+        "研究生",
+        "博士生"
+      ],
+      "shortSave": "最长 7 天",
+      "requirement": "官网或“青年驿站”小程序提交认证申请",
+      "spotlightHook": "来深求职先免费住再找工作",
+      "officialUrl": "https://home.szyouth.cn/",
+      "verifiedAt": "2026-12-07"
+    }
+  ]
+}
