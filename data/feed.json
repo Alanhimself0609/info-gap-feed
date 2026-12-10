@@ -1,7 +1,7 @@
 {
   "releaseVersion": "2026.W50",
   "weekId": "2026-W50",
-  "publishedAt": "2026-12-10T23:21:56+08:00",
+  "publishedAt": "2026-12-10T23:52:38+08:00",
   "qqGroup": "1129539967",
   "opportunities": [
     {
@@ -37,7 +37,7 @@
       "shortReward": "全国性",
       "fitWho": "全国",
       "spotlightHook": "english公开赛",
-      "timeCost": "2026-10-15 ~ 2026-12-11",
+      "timeCost": "2026-10-16 ~ 2026-12-11",
       "regions": [
         "全国"
       ],
@@ -48,7 +48,7 @@
       "datePrecision": "date",
       "registrationStart": "2026-05-11",
       "registrationDeadline": "2026-12-11",
-      "competitionStart": "2026-10-15",
+      "competitionStart": "2026-10-16",
       "competitionEnd": "2026-12-11",
       "submissionStatus": "未公布",
       "officialUrl": "https://www.saikr.com/vse/KYB/translation26",
@@ -163,7 +163,7 @@
       "shortReward": "全国性",
       "fitWho": "全国",
       "spotlightHook": "ai公开赛",
-      "timeCost": "2026-11-13 ~ 2026-12-13",
+      "timeCost": "2026-11-14 ~ 2026-12-13",
       "regions": [
         "全国"
       ],
@@ -174,7 +174,7 @@
       "datePrecision": "date",
       "registrationStart": "2026-04-20",
       "registrationDeadline": "2026-12-13",
-      "competitionStart": "2026-11-13",
+      "competitionStart": "2026-11-14",
       "competitionEnd": "2026-12-13",
       "submissionStatus": "未公布",
       "officialUrl": "https://www.saikr.com/vse/Robot/arborseek/26",
@@ -228,7 +228,7 @@
       "shortReward": "全国性",
       "fitWho": "全国",
       "spotlightHook": "值得关注的机会",
-      "timeCost": "2026-10-18 ~ 2026-12-17",
+      "timeCost": "2026-10-19 ~ 2026-12-17",
       "regions": [
         "全国"
       ],
@@ -239,7 +239,7 @@
       "datePrecision": "date",
       "registrationStart": "2026-10-19",
       "registrationDeadline": "2026-12-17",
-      "competitionStart": "2026-10-18",
+      "competitionStart": "2026-10-19",
       "competitionEnd": "2026-12-17",
       "submissionStatus": "未公布",
       "officialUrl": "https://www.saikr.com/vse/pyds/3",
@@ -312,7 +312,7 @@
       "shortReward": "全国性",
       "fitWho": "全国",
       "spotlightHook": "society公开赛",
-      "timeCost": "2026-07-15 ~ 2026-12-19",
+      "timeCost": "2026-07-16 ~ 2026-12-20",
       "regions": [
         "全国"
       ],
@@ -323,8 +323,8 @@
       "datePrecision": "date",
       "registrationStart": "2026-07-16",
       "registrationDeadline": "2026-12-19",
-      "competitionStart": "2026-07-15",
-      "competitionEnd": "2026-12-19",
+      "competitionStart": "2026-07-16",
+      "competitionEnd": "2026-12-20",
       "submissionStatus": "未公布",
       "officialUrl": "https://www.saikr.com/vse/Mental202602",
       "registrationUrl": "https://www.saikr.com/vse/Mental202602",
@@ -545,7 +545,7 @@
       "shortReward": "全国性",
       "fitWho": "全国",
       "spotlightHook": "值得关注的机会",
-      "timeCost": "2026-07-12 ~ 2026-12-19",
+      "timeCost": "2026-07-13 ~ 2026-12-20",
       "regions": [
         "全国"
       ],
@@ -556,8 +556,8 @@
       "datePrecision": "date",
       "registrationStart": "2026-07-13",
       "registrationDeadline": "2026-12-20",
-      "competitionStart": "2026-07-12",
-      "competitionEnd": "2026-12-19",
+      "competitionStart": "2026-07-13",
+      "competitionEnd": "2026-12-20",
       "submissionStatus": "未公布",
       "officialUrl": "https://www.saikr.com/vse/CXJYZqj2026",
       "registrationUrl": "https://www.saikr.com/vse/CXJYZqj2026",
@@ -587,7 +587,7 @@
       "shortReward": "全国性",
       "fitWho": "全国",
       "spotlightHook": "值得关注的机会",
-      "timeCost": "2026-07-31 ~ 2026-12-19",
+      "timeCost": "2026-08-01 ~ 2026-12-20",
       "regions": [
         "全国"
       ],
@@ -598,8 +598,8 @@
       "datePrecision": "date",
       "registrationStart": "2026-07-27",
       "registrationDeadline": "2026-12-20",
-      "competitionStart": "2026-07-31",
-      "competitionEnd": "2026-12-19",
+      "competitionStart": "2026-08-01",
+      "competitionEnd": "2026-12-20",
       "submissionStatus": "未公布",
       "officialUrl": "https://www.saikr.com/vse/XMTDX2026",
       "registrationUrl": "https://www.saikr.com/vse/XMTDX2026",
@@ -671,7 +671,7 @@
       "shortReward": "全国性",
       "fitWho": "全国",
       "spotlightHook": "english公开赛",
-      "timeCost": "2026-10-25 ~ 2026-12-25",
+      "timeCost": "2026-10-26 ~ 2026-12-25",
       "regions": [
         "全国"
       ],
@@ -682,7 +682,7 @@
       "datePrecision": "date",
       "registrationStart": "2026-10-27",
       "registrationDeadline": "2026-12-25",
-      "competitionStart": "2026-10-25",
+      "competitionStart": "2026-10-26",
       "competitionEnd": "2026-12-25",
       "submissionStatus": "未公布",
       "officialUrl": "https://www.saikr.com/vse/Writing2026",
@@ -1178,7 +1178,7 @@
       "shortReward": "全国性",
       "fitWho": "全国",
       "spotlightHook": "english公开赛",
-      "timeCost": "2026-11-28 ~ 2026-12-27",
+      "timeCost": "2026-11-29 ~ 2026-12-27",
       "regions": [
         "全国"
       ],
@@ -1189,7 +1189,7 @@
       "datePrecision": "date",
       "registrationStart": "2026-09-10",
       "registrationDeadline": "2027-01-31",
-      "competitionStart": "2026-11-28",
+      "competitionStart": "2026-11-29",
       "competitionEnd": "2026-12-27",
       "submissionStatus": "未公布",
       "officialUrl": "https://www.saikr.com/vse/BXBXZ2026",
