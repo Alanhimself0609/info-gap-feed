@@ -1,7 +1,7 @@
 {
-  "releaseVersion": "2026.W50",
-  "weekId": "2026-W50",
-  "publishedAt": "2026-12-10T23:52:38+08:00",
+  "releaseVersion": "2026.W51",
+  "weekId": "2026-W51",
+  "publishedAt": "2026-12-14T21:28:08+08:00",
   "qqGroup": "1129539967",
   "opportunities": [
     {
@@ -25,197 +25,6 @@
       "deadline": "2027-04-30",
       "officialUrl": "https://cy.ncss.cn",
       "verifiedAt": "2026-12-07"
-    },
-    {
-      "id": "saikr-kyb-translation26",
-      "channel": "opportunity",
-      "subType": "赛事",
-      "grade": "A",
-      "discipline": "综合",
-      "domain": "人文文体",
-      "title": "2026年第五届“空英杯”全国大学生英语翻译竞赛",
-      "shortReward": "全国性",
-      "fitWho": "全国",
-      "spotlightHook": "english公开赛",
-      "timeCost": "2026-10-16 ~ 2026-12-11",
-      "regions": [
-        "全国"
-      ],
-      "identities": [],
-      "deadline": "2026-12-11",
-      "deadlineKind": "registration",
-      "deadlineNote": "截止时刻未核验",
-      "datePrecision": "date",
-      "registrationStart": "2026-05-11",
-      "registrationDeadline": "2026-12-11",
-      "competitionStart": "2026-10-16",
-      "competitionEnd": "2026-12-11",
-      "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/KYB/translation26",
-      "registrationUrl": "https://www.saikr.com/vse/KYB/translation26",
-      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
-      "organizer": "《空中英语教室》杂志社",
-      "editionTrack": "english",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1788335912621/1788335912621h5ay3287t1p.jpg",
-      "source": "saikr",
-      "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
-      "evidence": [
-        {
-          "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/KYB/translation26"
-        }
-      ]
-    },
-    {
-      "id": "saikr-office26",
-      "channel": "opportunity",
-      "subType": "赛事",
-      "grade": "A",
-      "discipline": "综合",
-      "domain": "其他",
-      "title": "2026年全国大学生Office办公应用能力大赛",
-      "shortReward": "全国性",
-      "fitWho": "全国",
-      "spotlightHook": "society公开赛",
-      "timeCost": "2026-12-12 ~ 2026-12-12",
-      "regions": [
-        "全国"
-      ],
-      "identities": [],
-      "deadline": "2026-12-12",
-      "deadlineKind": "registration",
-      "deadlineNote": "截止时刻未核验",
-      "datePrecision": "date",
-      "registrationStart": "2026-07-27",
-      "registrationDeadline": "2026-12-12",
-      "competitionStart": "2026-12-12",
-      "competitionEnd": "2026-12-12",
-      "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/Office26",
-      "registrationUrl": "https://www.saikr.com/vse/Office26",
-      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
-      "organizer": "大国英才（北京）职业技能鉴定中心",
-      "editionTrack": "society",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1785296549228/1785296549228g2zhnx96nm7.png",
-      "source": "saikr",
-      "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
-      "evidence": [
-        {
-          "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/Office26"
-        }
-      ]
-    },
-    {
-      "id": "saikr-hqbrgzn2603",
-      "channel": "opportunity",
-      "subType": "赛事",
-      "grade": "A",
-      "discipline": "理工",
-      "domain": "计算机与 AI",
-      "title": "【本周末开考】2026“华青杯”大学生人工智能大赛——AI机器人素养赛项",
-      "shortReward": "全国性",
-      "fitWho": "全国",
-      "spotlightHook": "ai公开赛",
-      "timeCost": "2026-12-13 ~ 2026-12-14",
-      "regions": [
-        "全国"
-      ],
-      "identities": [],
-      "deadline": "2026-12-13",
-      "deadlineKind": "registration",
-      "deadlineNote": "截止时刻未核验",
-      "datePrecision": "date",
-      "registrationStart": "2026-07-16",
-      "registrationDeadline": "2026-12-13",
-      "competitionStart": "2026-12-13",
-      "competitionEnd": "2026-12-14",
-      "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/HQBRGZN2603",
-      "registrationUrl": "https://www.saikr.com/vse/HQBRGZN2603",
-      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
-      "organizer": "中国国际科技促进会青少年人工智能教育普及工作委员会",
-      "editionTrack": "ai",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1783497448520/1783497448520show1x2bjc.png",
-      "source": "saikr",
-      "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
-      "evidence": [
-        {
-          "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/HQBRGZN2603"
-        }
-      ]
-    },
-    {
-      "id": "saikr-robot-arborseek-26",
-      "channel": "opportunity",
-      "subType": "赛事",
-      "grade": "A",
-      "discipline": "理工",
-      "domain": "计算机与 AI",
-      "title": "【倒计时3天】2026全国大学生机器人与算法大赛-模拟仿真赛道",
-      "shortReward": "全国性",
-      "fitWho": "全国",
-      "spotlightHook": "ai公开赛",
-      "timeCost": "2026-11-14 ~ 2026-12-13",
-      "regions": [
-        "全国"
-      ],
-      "identities": [],
-      "deadline": "2026-12-13",
-      "deadlineKind": "registration",
-      "deadlineNote": "截止时刻未核验",
-      "datePrecision": "date",
-      "registrationStart": "2026-04-20",
-      "registrationDeadline": "2026-12-13",
-      "competitionStart": "2026-11-14",
-      "competitionEnd": "2026-12-13",
-      "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/Robot/arborseek/26",
-      "registrationUrl": "https://www.saikr.com/vse/Robot/arborseek/26",
-      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
-      "organizer": "中国机电一体化技术应用协会",
-      "editionTrack": "ai",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1794386053413/17943860534132r6dl1yqurj.jpg",
-      "source": "saikr",
-      "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
-      "evidence": [
-        {
-          "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/Robot/arborseek/26"
-        }
-      ]
-    },
-    {
-      "id": "opp-tc-pwcj2c",
-      "channel": "opportunity",
-      "subType": "赛事",
-      "grade": "A",
-      "discipline": "理工",
-      "title": "2026 Qoder 高校创造力大赛",
-      "spotlightHook": "天池算法赛，线上提交拿奖金",
-      "shortReward": "9 万奖金",
-      "fitWho": "会建模 / 算法 / 数据分析",
-      "timeCost": "线上赛，按榜提交",
-      "regions": [
-        "全国"
-      ],
-      "identities": [
-        "本科生",
-        "研究生",
-        "博士生"
-      ],
-      "deadline": "2026-12-15",
-      "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532536/introduction",
-      "verifiedAt": "2026-12-10"
     },
     {
       "id": "saikr-pyds-3",
@@ -250,8 +59,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1791856072799/17918560727993uuicdjk1ou.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -260,59 +69,17 @@
       ]
     },
     {
-      "id": "saikr-2026industrial",
-      "channel": "opportunity",
-      "subType": "赛事",
-      "grade": "A",
-      "discipline": "理工",
-      "domain": "计算机与 AI",
-      "title": "【26年最后一场】第二届工业互联网技术与应用挑战赛——工业互联网专项赛道",
-      "shortReward": "全国性",
-      "fitWho": "全国",
-      "spotlightHook": "ai公开赛",
-      "timeCost": "2026-12-19 ~ 2026-12-20",
-      "regions": [
-        "全国"
-      ],
-      "identities": [],
-      "deadline": "2026-12-18",
-      "deadlineKind": "registration",
-      "deadlineNote": "截止时刻未核验",
-      "datePrecision": "date",
-      "registrationStart": "2026-02-25",
-      "registrationDeadline": "2026-12-18",
-      "competitionStart": "2026-12-19",
-      "competitionEnd": "2026-12-20",
-      "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/2026Industrial",
-      "registrationUrl": "https://www.saikr.com/vse/2026Industrial",
-      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
-      "organizer": "中国互联网协会智慧教育工作委员会",
-      "editionTrack": "ai",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1783592606120/1783592606120302bgxff5u6.png",
-      "source": "saikr",
-      "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
-      "evidence": [
-        {
-          "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/2026Industrial"
-        }
-      ]
-    },
-    {
-      "id": "saikr-mental202602",
+      "id": "saikr-smkx2026",
       "channel": "opportunity",
       "subType": "赛事",
       "grade": "A",
       "discipline": "理工",
       "domain": "科学健康",
-      "title": "【最后一场】2026年高校大学生健康与心理能力大赛",
+      "title": "第二届“智联杯”大学生生命科学暨科普大赛",
       "shortReward": "全国性",
       "fitWho": "全国",
-      "spotlightHook": "society公开赛",
-      "timeCost": "2026-07-16 ~ 2026-12-20",
+      "spotlightHook": "值得关注的机会",
+      "timeCost": "2026-08-07 ~ 2026-12-19",
       "regions": [
         "全国"
       ],
@@ -321,81 +88,39 @@
       "deadlineKind": "registration",
       "deadlineNote": "截止时刻未核验",
       "datePrecision": "date",
-      "registrationStart": "2026-07-16",
+      "registrationStart": "2026-08-07",
       "registrationDeadline": "2026-12-19",
-      "competitionStart": "2026-07-16",
-      "competitionEnd": "2026-12-20",
+      "competitionStart": "2026-08-07",
+      "competitionEnd": "2026-12-19",
       "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/Mental202602",
-      "registrationUrl": "https://www.saikr.com/vse/Mental202602",
+      "officialUrl": "https://www.saikr.com/vse/SMKX2026",
+      "registrationUrl": "https://www.saikr.com/vse/SMKX2026",
       "entryGate": "赛氪公开赛页，报名入口可能需要登录",
-      "organizer": "中国商业技师协会",
-      "editionTrack": "society",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1783670762054/1783670762054igisy3ty48.png",
+      "organizer": "中国智慧工程研究会",
+      "editionTrack": "occupation",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1786584781779/1786584781779elitf5qjx1.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/Mental202602"
+          "url": "https://www.saikr.com/vse/SMKX2026"
         }
       ]
     },
     {
-      "id": "saikr-reading2026",
+      "id": "saikr-2026yxjk",
       "channel": "opportunity",
       "subType": "赛事",
       "grade": "A",
-      "discipline": "综合",
-      "domain": "人文文体",
-      "title": "2026年第六届《英语世界》杯全国大学生英语阅读大赛",
+      "discipline": "理工",
+      "domain": "科学健康",
+      "title": "【仅剩最后一场】2026年高校大学生医学健康知识大赛",
       "shortReward": "全国性",
       "fitWho": "全国",
-      "spotlightHook": "english公开赛",
-      "timeCost": "2026-12-20 ~ 2026-12-20",
-      "regions": [
-        "全国"
-      ],
-      "identities": [],
-      "deadline": "2026-12-19",
-      "deadlineKind": "registration",
-      "deadlineNote": "截止时刻未核验",
-      "datePrecision": "date",
-      "registrationStart": "2026-10-20",
-      "registrationDeadline": "2026-12-19",
-      "competitionStart": "2026-12-20",
-      "competitionEnd": "2026-12-20",
-      "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/Reading2026",
-      "registrationUrl": "https://www.saikr.com/vse/Reading2026",
-      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
-      "organizer": "商务印书馆《英语世界》杂志社",
-      "editionTrack": "english",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1792551620318/17925516203184vbekuiczqe.png",
-      "source": "saikr",
-      "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
-      "evidence": [
-        {
-          "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/Reading2026"
-        }
-      ]
-    },
-    {
-      "id": "saikr-zwb2026",
-      "channel": "opportunity",
-      "subType": "赛事",
-      "grade": "A",
-      "discipline": "综合",
-      "domain": "人文文体",
-      "title": "【最后一场】2026年“中外杯”大学生英语翻译大赛",
-      "shortReward": "全国性",
-      "fitWho": "全国",
-      "spotlightHook": "english公开赛",
+      "spotlightHook": "health公开赛",
       "timeCost": "2026-12-19 ~ 2026-12-19",
       "regions": [
         "全国"
@@ -405,67 +130,25 @@
       "deadlineKind": "registration",
       "deadlineNote": "截止时刻未核验",
       "datePrecision": "date",
-      "registrationStart": "2026-08-28",
+      "registrationStart": "2026-09-03",
       "registrationDeadline": "2026-12-19",
       "competitionStart": "2026-12-19",
       "competitionEnd": "2026-12-19",
       "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/ZWB2026",
-      "registrationUrl": "https://www.saikr.com/vse/ZWB2026",
+      "officialUrl": "https://www.saikr.com/vse/2026YXJK",
+      "registrationUrl": "https://www.saikr.com/vse/2026YXJK",
       "entryGate": "赛氪公开赛页，报名入口可能需要登录",
-      "organizer": "中国外文局亚太传播中心（人民中国杂志社、中国报道杂志社）",
-      "editionTrack": "english",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1787888976932/1787888976932wjyxdkau8yj.jpg",
+      "organizer": "贵州省实验医学研究院 / 高校大学生医学健康知识大赛组委会",
+      "editionTrack": "health",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1788416968280/1788416968280sdu7dp9666.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/ZWB2026"
-        }
-      ]
-    },
-    {
-      "id": "saikr-soim26a",
-      "channel": "opportunity",
-      "subType": "赛事",
-      "grade": "A",
-      "discipline": "理工",
-      "domain": "科学健康",
-      "title": "【即将截止】第五届全国大学生奥林匹克数学竞赛（秋季赛）",
-      "shortReward": "全国性",
-      "fitWho": "全国",
-      "spotlightHook": "match公开赛",
-      "timeCost": "2026-12-19 ~ 2026-12-19",
-      "regions": [
-        "全国"
-      ],
-      "identities": [],
-      "deadline": "2026-12-19",
-      "deadlineKind": "registration",
-      "deadlineNote": "截止时刻未核验",
-      "datePrecision": "date",
-      "registrationStart": "2026-08-25",
-      "registrationDeadline": "2026-12-19",
-      "competitionStart": "2026-12-19",
-      "competitionEnd": "2026-12-19",
-      "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/SOIM26A",
-      "registrationUrl": "https://www.saikr.com/vse/SOIM26A",
-      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
-      "organizer": "数学周报社",
-      "editionTrack": "match",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1787650783117/1787650783117gr10sm1ad1g.png",
-      "source": "saikr",
-      "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
-      "evidence": [
-        {
-          "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/SOIM26A"
+          "url": "https://www.saikr.com/vse/2026YXJK"
         }
       ]
     },
@@ -490,7 +173,49 @@
       ],
       "deadline": "2026-12-20",
       "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532460/introduction",
-      "verifiedAt": "2026-12-10"
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "saikr-gpa26y",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "其他",
+      "title": "2026年“金爪奖”全国萌宠大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "值得关注的机会",
+      "timeCost": "2026-07-15 ~ 2026-12-20",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-20",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-07-15",
+      "registrationDeadline": "2026-12-20",
+      "competitionStart": "2026-07-15",
+      "competitionEnd": "2026-12-20",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/GPA26Y",
+      "registrationUrl": "https://www.saikr.com/vse/GPA26Y",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "“金爪奖”全国萌宠大赛组委会",
+      "editionTrack": "song_and_dance",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1784531260288/1784531260288tjksvjs30mo.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/GPA26Y"
+        }
+      ]
     },
     {
       "id": "saikr-kybreading26",
@@ -525,8 +250,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1788860394739/17888603947393k0ian1pscw.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -567,8 +292,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1783330855866/1783330855866z3jynqjcqs.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -609,8 +334,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1784712373562/1784712373562yjpxei2k9c.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -619,17 +344,17 @@
       ]
     },
     {
-      "id": "saikr-2026rgzn",
+      "id": "saikr-mental202602",
       "channel": "opportunity",
       "subType": "赛事",
       "grade": "A",
       "discipline": "理工",
-      "domain": "计算机与 AI",
-      "title": "2026年高校大学生“工创杯”人工智能知识大赛",
+      "domain": "科学健康",
+      "title": "【本周开考】2026年高校大学生健康与心理能力大赛",
       "shortReward": "全国性",
       "fitWho": "全国",
-      "spotlightHook": "ai公开赛",
-      "timeCost": "2026-12-20 ~ 2026-12-20",
+      "spotlightHook": "society公开赛",
+      "timeCost": "2026-07-16 ~ 2026-12-20",
       "regions": [
         "全国"
       ],
@@ -638,25 +363,25 @@
       "deadlineKind": "registration",
       "deadlineNote": "截止时刻未核验",
       "datePrecision": "date",
-      "registrationStart": "2026-08-10",
+      "registrationStart": "2026-07-16",
       "registrationDeadline": "2026-12-20",
-      "competitionStart": "2026-12-20",
+      "competitionStart": "2026-07-16",
       "competitionEnd": "2026-12-20",
       "submissionStatus": "未公布",
-      "officialUrl": "https://www.saikr.com/vse/2026RGZN",
-      "registrationUrl": "https://www.saikr.com/vse/2026RGZN",
+      "officialUrl": "https://www.saikr.com/vse/Mental202602",
+      "registrationUrl": "https://www.saikr.com/vse/Mental202602",
       "entryGate": "赛氪公开赛页，报名入口可能需要登录",
       "organizer": "中国商业技师协会",
-      "editionTrack": "ai",
-      "cover": "https://publicqn.saikr.com/saikr/contest/1786327256999/1786327256999nxrfw7qu8y.png",
+      "editionTrack": "society",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1783670762054/1783670762054igisy3ty48.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
-          "url": "https://www.saikr.com/vse/2026RGZN"
+          "url": "https://www.saikr.com/vse/Mental202602"
         }
       ]
     },
@@ -693,8 +418,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1792737854686/1792737854686kkkfcdwbbsi.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -735,8 +460,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1784704056499/178470405649954wrl5wtpos.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -777,12 +502,54 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1787127539463/1787127539463bba177tbhr9.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
           "url": "https://www.saikr.com/vse/CLComputer2026WT"
+        }
+      ]
+    },
+    {
+      "id": "saikr-2026-ydyl-trade",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "其他",
+      "title": "【仅剩最后一场】第四届“一带一路”大学生贸易知识挑战",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "society公开赛",
+      "timeCost": "2026-12-26 ~ 2026-12-26",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-26",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-20",
+      "registrationDeadline": "2026-12-26",
+      "competitionStart": "2026-12-26",
+      "competitionEnd": "2026-12-26",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/2026/YDYL/Trade",
+      "registrationUrl": "https://www.saikr.com/vse/2026/YDYL/Trade",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国欧洲经济技术合作协会一带一路经济文化工作委员会",
+      "editionTrack": "society",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1789612685164/17896126851642t4ymwdff0p.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/2026/YDYL/Trade"
         }
       ]
     },
@@ -819,8 +586,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1786009198523/1786009198523k27vh7sdf5o.jpg",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -861,8 +628,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1788506856873/17885068568730s76pb8tobgd.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -877,7 +644,7 @@
       "grade": "A",
       "discipline": "综合",
       "domain": "人文文体",
-      "title": "【最后17天】第三届“中国故事大赛·双语中国”大学生英语语法大赛",
+      "title": "【最后12天】第三届“中国故事大赛·双语中国”大学生英语语法大赛",
       "shortReward": "全国性",
       "fitWho": "全国",
       "spotlightHook": "english公开赛",
@@ -903,8 +670,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1794207948705/1794207948705n2vq7gn6f2k.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -945,8 +712,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1784254840143/1784254840143cg11xv68ypd.jpg",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -987,8 +754,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1793869384303/1793869384303i09thj8nsfp.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -1029,12 +796,54 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1794299846643/1794299846643jepo7vw5s4l.jpg",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
           "url": "https://www.saikr.com/vse/59954"
+        }
+      ]
+    },
+    {
+      "id": "saikr-claibm2026wn",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "2026年第二届计算机能力竞赛暨城市联赛（冬季赛）——AI大模型创新应用挑战赛道",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "ai公开赛",
+      "timeCost": "2026-12-26 ~ 2026-12-27",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-27",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-27",
+      "registrationDeadline": "2026-12-27",
+      "competitionStart": "2026-12-26",
+      "competitionEnd": "2026-12-27",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/CLAIBM2026WN",
+      "registrationUrl": "https://www.saikr.com/vse/CLAIBM2026WN",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "大连市计算机学会 / 苏州市计算机学会 / 天津市计算机学会",
+      "editionTrack": "ai",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1787033139746/1787033139746kpp05esotqd.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/CLAIBM2026WN"
         }
       ]
     },
@@ -1071,8 +880,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1792719827302/1792719827302azlrwb2b9r.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -1113,12 +922,54 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1786695471283/1786695471283av39735py4g.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
           "url": "https://www.saikr.com/vse/2026R"
+        }
+      ]
+    },
+    {
+      "id": "saikr-ctcyc2026",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "月底截止 | 2026年第七届“中译国青杯”国际组织文件翻译大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2026-09-16 ~ 2026-12-31",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-30",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-09-16",
+      "registrationDeadline": "2026-12-30",
+      "competitionStart": "2026-09-16",
+      "competitionEnd": "2026-12-31",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/CTCYC2026",
+      "registrationUrl": "https://www.saikr.com/vse/CTCYC2026",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国对外翻译有限公司",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1791439959364/179143995936404il16p1j4hr.png",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/CTCYC2026"
         }
       ]
     },
@@ -1143,7 +994,133 @@
       ],
       "deadline": "2026-12-31",
       "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532510/introduction",
-      "verifiedAt": "2026-12-10"
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "saikr-aigc2601",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "2026 “AI生成世界”— AI图像图形技术创新大赛【AI生成图像赛道】",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "值得关注的机会",
+      "timeCost": "2026-11-04 ~ 2027-01-04",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2026-12-31",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-08-31",
+      "registrationDeadline": "2026-12-31",
+      "competitionStart": "2026-11-04",
+      "competitionEnd": "2027-01-04",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/AIGC2601",
+      "registrationUrl": "https://www.saikr.com/vse/AIGC2601",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国图像图形学会",
+      "editionTrack": "computer",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1796815095601/1796815095601tk5988587n.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/AIGC2601"
+        }
+      ]
+    },
+    {
+      "id": "saikr-26kj",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "理工",
+      "domain": "计算机与 AI",
+      "title": "2026全国大学生机器人与算法大赛-科技英语（科普知识赛道）",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2027-01-09 ~ 2027-01-09",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2027-01-09",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-10-10",
+      "registrationDeadline": "2027-01-09",
+      "competitionStart": "2027-01-09",
+      "competitionEnd": "2027-01-09",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/26KJ",
+      "registrationUrl": "https://www.saikr.com/vse/26KJ",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国机电一体化技术应用协会",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1791428300591/1791428300591mx447h638il.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/26KJ"
+        }
+      ]
+    },
+    {
+      "id": "saikr-cfc26v",
+      "channel": "opportunity",
+      "subType": "赛事",
+      "grade": "A",
+      "discipline": "综合",
+      "domain": "人文文体",
+      "title": "【最后一场】2026年“中外杯”大学生英语词汇大赛",
+      "shortReward": "全国性",
+      "fitWho": "全国",
+      "spotlightHook": "english公开赛",
+      "timeCost": "2027-01-10 ~ 2027-01-10",
+      "regions": [
+        "全国"
+      ],
+      "identities": [],
+      "deadline": "2027-01-10",
+      "deadlineKind": "registration",
+      "deadlineNote": "截止时刻未核验",
+      "datePrecision": "date",
+      "registrationStart": "2026-10-12",
+      "registrationDeadline": "2027-01-10",
+      "competitionStart": "2027-01-10",
+      "competitionEnd": "2027-01-10",
+      "submissionStatus": "未公布",
+      "officialUrl": "https://www.saikr.com/vse/CFC26V",
+      "registrationUrl": "https://www.saikr.com/vse/CFC26V",
+      "entryGate": "赛氪公开赛页，报名入口可能需要登录",
+      "organizer": "中国外文局亚太传播中心（人民中国杂志社、中国报道杂志社）",
+      "editionTrack": "english",
+      "cover": "https://publicqn.saikr.com/saikr/contest/1791617306032/179161730603215bnvpvddql.jpg",
+      "source": "saikr",
+      "sourceLabel": "赛氪",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "evidence": [
+        {
+          "label": "赛氪公开赛页",
+          "url": "https://www.saikr.com/vse/CFC26V"
+        }
+      ]
     },
     {
       "id": "opp-3chuang",
@@ -1200,8 +1177,8 @@
       "cover": "https://publicqn.saikr.com/saikr/contest/1788317869007/1788317869007p9if3g6bvbq.png",
       "source": "saikr",
       "sourceLabel": "赛氪",
-      "collectedAt": "2026-12-10",
-      "verifiedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "evidence": [
         {
           "label": "赛氪公开赛页",
@@ -1318,7 +1295,7 @@
       ],
       "deadline": "2027-03-11",
       "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532538/introduction",
-      "verifiedAt": "2026-12-10"
+      "verifiedAt": "2026-12-14"
     },
     {
       "id": "opp-tc-pwcj2d",
@@ -1341,7 +1318,7 @@
       ],
       "deadline": "2027-03-11",
       "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532537/introduction",
-      "verifiedAt": "2026-12-10"
+      "verifiedAt": "2026-12-14"
     },
     {
       "id": "opp-lanqiao",
@@ -1386,7 +1363,7 @@
       ],
       "deadline": "2027-05-25",
       "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532338/introduction",
-      "verifiedAt": "2026-12-10"
+      "verifiedAt": "2026-12-14"
     },
     {
       "id": "opp-tc-pwcj0l",
@@ -1409,7 +1386,7 @@
       ],
       "deadline": "2027-05-31",
       "officialUrl": "https://tianchi.aliyun.com/competition/entrance/532515/introduction",
-      "verifiedAt": "2026-12-10"
+      "verifiedAt": "2026-12-14"
     },
     {
       "id": "opp-dgm",
@@ -1476,14 +1453,14 @@
       "verifiedAt": "2026-12-07"
     },
     {
-      "id": "opp-dp-sxxxy",
+      "id": "opp-dp-sxtl9",
       "channel": "opportunity",
       "subType": "赛事",
       "grade": "B",
       "discipline": "理工",
-      "title": "AWS MSP AI Hackathon",
+      "title": "QNX Global Hackathon",
       "spotlightHook": "全球线上黑客松，远程可参加",
-      "shortReward": "奖金 $64,000",
+      "shortReward": "奖金 $50,000",
       "fitWho": "会开发 / 设计 / 产品，能英文协作",
       "timeCost": "线上 1~3 天集中开发",
       "regions": [
@@ -1494,9 +1471,9 @@
         "研究生",
         "博士生"
       ],
-      "deadline": "2026-12-11",
-      "officialUrl": "https://aws-agentic-msp.devpost.com/",
-      "verifiedAt": "2026-12-10"
+      "deadline": "2026-12-15",
+      "officialUrl": "https://qnx.devpost.com/",
+      "verifiedAt": "2026-12-14"
     },
     {
       "id": "opp-fwwb",
@@ -1682,8 +1659,7 @@
       "origin": "existing",
       "previousId": "opp-mt-jw2s4c",
       "sources": [
-        "feed",
-        "meituan"
+        "feed"
       ],
       "alternateUrl": null,
       "suspectedDuplicate": true
@@ -1847,8 +1823,7 @@
       "origin": "existing",
       "previousId": "opp-mt-uj9g9i",
       "sources": [
-        "feed",
-        "meituan"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -1889,8 +1864,7 @@
       "origin": "existing",
       "previousId": "opp-mt-7shawl",
       "sources": [
-        "feed",
-        "meituan"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -1930,8 +1904,7 @@
       "origin": "existing",
       "previousId": "opp-mt-o3k50l",
       "sources": [
-        "feed",
-        "meituan"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -2412,7 +2385,8 @@
       "sources": [
         "feed"
       ],
-      "alternateUrl": null
+      "alternateUrl": null,
+      "suspectedDuplicate": true
     },
     {
       "id": "opp-gd-zhanchi",
@@ -2626,8 +2600,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-wal0dr",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -2896,8 +2869,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-rjngou",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -2941,8 +2913,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-1oxj8d",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -2986,8 +2957,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-x4wf72",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3031,8 +3001,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-76uv60",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3121,8 +3090,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-o0vzh2",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3166,8 +3134,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-zgct4s",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3211,8 +3178,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-ijk8v1",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3301,8 +3267,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-imipym",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3346,8 +3311,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-t3lc51",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3391,8 +3355,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-njvj6p",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3436,8 +3399,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-4nuv75",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3526,8 +3488,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-g6n738",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3616,8 +3577,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-m7e6ch",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3661,8 +3621,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-ac95et",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3706,8 +3665,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-nzpid1",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3751,8 +3709,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-iizq91",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3796,8 +3753,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-neerb2",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3886,8 +3842,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-8q0bs5",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3931,8 +3886,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-xi72jq",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -3976,8 +3930,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-fkn75j",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -4021,8 +3974,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-q2i61u",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -4066,8 +4018,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-j1h0bs",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     },
@@ -4111,8 +4062,7 @@
       "origin": "existing",
       "previousId": "opp-sxs-czso8t",
       "sources": [
-        "feed",
-        "shixiseng"
+        "feed"
       ],
       "alternateUrl": null
     }
@@ -4277,36 +4227,36 @@
   ],
   "videos": [
     {
-      "id": "vid-bili-62skwq",
+      "id": "vid-bili-szd8rh",
       "channel": "video",
-      "title": "【漫士】所以，到底啥是黎曼猜想？怎么解决的？",
-      "speaker": "漫士沉思录",
+      "title": "我去了趟琉球，怎么到处都是汉字啊？？",
+      "speaker": "有山先生",
       "platform": "哔哩哔哩",
-      "durationSec": 5438,
+      "durationSec": 1912,
       "access": "cn_direct",
       "takeaways": [
-        "给我做自闭了",
-        "几乎是上课的级别",
-        "我真的是完整把复变函数"
+        "琉球篇剪完了",
+        "汉字文化圈本算小众",
+        "琉球就更冷门了"
       ],
       "spotlightHook": "知识区高分长视频，值得一看",
-      "url": "https://www.bilibili.com/video/BV1pB15zkET9"
+      "url": "https://www.bilibili.com/video/BV1ezkhzKECA"
     },
     {
-      "id": "vid-bili-z53m3o",
+      "id": "vid-bili-okeq69",
       "channel": "video",
-      "title": "【文海激流】中国卡车司机——五年调研、161万字的《中国卡车司机调查报告》，讲述了什么？",
-      "speaker": "温竣岩",
+      "title": "全球怎么同时陷入国债危机了？",
+      "speaker": "小Lin说",
       "platform": "哔哩哔哩",
-      "durationSec": 3482,
+      "durationSec": 1329,
       "access": "cn_direct",
       "takeaways": [
-        "2020年7月",
-        "歌手张茜发布歌曲《用力活着》",
-        "这首普通的歌因其节奏和歌词"
+        "梳理核心概念",
+        "讲清关键结论",
+        "给出可落地的方法"
       ],
       "spotlightHook": "知识区高分长视频，值得一看",
-      "url": "https://www.bilibili.com/video/BV1Fx14zgEPn"
+      "url": "https://www.bilibili.com/video/BV1SVkHzwEPF"
     },
     {
       "id": "vid-bili-bths9c",
